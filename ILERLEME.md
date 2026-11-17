@@ -3,4 +3,6 @@
 30.10.2026 | tekrar 2. tur | 45 dk
 02.11.2026 | video 11  | 18 dk izleme | 70 dk alıştırma
 03.11.2026 | video 12-13 | 30 dk izleme | 80 dk alıştırma
-sonraki adim  video 14-15 (while, enumerate/zip/range) 
+04.11.2026 | video 14-15 | (yarım kalan ders)
+17.11.2026 | #14-15 alıştırma | 80 dk (devamı)
+sonraki adim video 16-17 (break/continue/pass + quiz)
