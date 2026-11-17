@@ -5,4 +5,5 @@
 03.11.2026 | video 12-13 | 30 dk izleme | 80 dk alıştırma
 04.11.2026 | video 14-15 | (yarım kalan ders)
 17.11.2026 | #14-15 alıştırma | 80 dk (devamı)
-sonraki adim video 16-17 (break/continue/pass + quiz)
+17.11.2026 | video 16-17 (break/continue/pass + quiz) 70 dakika (izleme+quiz)
+sonraki adim video 18-19 (fonksiyonlar)
