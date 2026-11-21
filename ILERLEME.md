@@ -9,4 +9,6 @@
 18.11.2026 | mini program alıştırması yapıldı 100 dk
 18.11.2026 | video 18-19 izlendi 50 dk
 18.11.2026 | mini programın fonksiyonlu hali zar zor yapildi 100 dk
-sonraki adim SQL'e giriş
+21.11.2026 | SQLBolt ders 1-4 | 40 dk
+21.11.2026 | fonksiyon ısınması (isinma_fonk.py) | 40 dk
+sonraki adim: SQLBolt ders 5 + video 20

@@ -1,0 +1,68 @@
+-- SQLBolt Ders 1: SELECT queries 101
+-- Görev 1: Her filmin adını getir
+SELECT Title
+FROM Movies
+
+SELECT Director
+FROM Movies
+
+SELECT Title, Director
+FROM Movies
+
+SELECT Title, Year
+FROM Movies
+
+SELECT * 
+FROM Movies
+
+--Görev 2:SQL Lesson 2: Queries with constraints (Pt. 1)
+--Find the movie with a row id of 6 
+SELECT Id, Title
+FROM movies
+WHERE ID = 6
+--Find the movies released in the years between 2000 and 2010 
+SELECT *
+FROM movies
+WHERE Year BETWEEN 2000 and 2010
+--Find the movies not released in the years between 2000 and 2010 
+SELECT *
+FROM movies
+WHERE Year not BETWEEN 2000 and 2010
+--Find the first 5 Pixar movies and their release year
+SELECT title, year FROM movies
+ORDER BY year ASC
+LIMIT 5;
+
+--SQL Lesson 3: Queries with constraints (Pt. 2)
+--Find all the Toy Story movies 
+SELECT title, director FROM movies 
+WHERE title LIKE "Toy Story%";
+--Find all the movies directed by John Lasseter
+SELECT Title, Director
+FROM Movies
+WHERE Director LIKE "John Lasseter";
+--Find all the movies (and director) not directed by John Lasseter
+SELECT Title, Director
+FROM Movies
+WHERE Director not LIKE "John Lasseter";
+--Find all the WALL-* movies
+SELECT Title
+FROM Movies
+WHERE Title LIKE "WALL-_%"
+--SQL Lesson 4: Filtering and sorting Query results
+--List all directors of Pixar movies (alphabetically), without duplicates
+SELECT DISTINCT director 
+FROM movies
+ORDER BY director ASC;
+--List the last four Pixar movies released (ordered from most recent to least)
+SELECT title, year FROM movies
+ORDER BY year DESC
+LIMIT 4;
+--List the first five Pixar movies sorted alphabetically
+SELECT title, year FROM movies
+ORDER BY Title ASC
+LIMIT 5;
+--List the next five Pixar movies sorted alphabetically
+SELECT * FROM movies
+ORDER BY title ASC
+LIMIT 5 OFFSET 5;
