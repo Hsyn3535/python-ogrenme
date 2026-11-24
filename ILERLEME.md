@@ -11,4 +11,8 @@
 18.11.2026 | mini programın fonksiyonlu hali zar zor yapildi 100 dk
 21.11.2026 | SQLBolt ders 1-4 | 40 dk
 21.11.2026 | fonksiyon ısınması (isinma_fonk.py) | 40 dk
-sonraki adim: SQLBolt ders 5 + video 20
+24.11.2026 | SQLBolt ders 5 | 20 dk
+24.11.2026 | çiftlik SQL alıştırması 1 | 23 dk
+24.11.2026 | cüzdan ısınması (isinma_cuzdan.py) | 30 dk
+24.11.2026 | video 20 (map/filter/lambda) + v20.py | 20 dk
+sonraki adim: lambda ısınması + #20 çiftlik alıştırması + SQLBolt ders 6
