@@ -107,3 +107,39 @@ SELECT City, Population FROM north_american_cities
 WHERE Country = "United States"
 ORDER BY Population DESC
 LIMIT 2 OFFSET 2
+
+--SQL Lesson 6: Multi-table queries with JOINs
+
+--Find the domestic and international sales for each movie
+SELECT * FROM movies
+INNER JOIN BoxOffice
+    ON id = Movie_id;
+
+--Show the sales numbers for each movie that did better internationally rather than domestically
+SELECT * FROM movies
+INNER JOIN BoxOffice
+    ON id = Movie_id
+WHERE international_sales > domestic_sales;
+
+--List all the movies by their ratings in descending order
+SELECT * FROM movies
+INNER JOIN BoxOffice
+    ON id = Movie_id
+ORDER BY Rating DESC;
+
+--SQL Lesson 7: OUTER JOINs
+
+--Find the list of all buildings that have employees
+SELECT DISTINCT Building FROM employees;
+--2.yol
+SELECT DISTINCT Building FROM Employees
+INNER JOIN Buildings
+    ON Buildings.Building_name = Employees.Building;
+
+--Find the list of all buildings and their capacity
+SELECT * FROM Buildings;
+
+--List all buildings and the distinct employee roles in each building (including empty buildings)
+SELECT DISTINCT building_name, Role FROM buildings
+LEFT JOIN employees
+    ON Buildings.Building_name = Employees.Building;

@@ -15,4 +15,9 @@
 24.11.2026 | çiftlik SQL alıştırması 1 | 23 dk
 24.11.2026 | cüzdan ısınması (isinma_cuzdan.py) | 30 dk
 24.11.2026 | video 20 (map/filter/lambda) + v20.py | 20 dk
-sonraki adim: lambda ısınması + #20 çiftlik alıştırması + SQLBolt ders 6
+25.11.2026 | SQLBolt ders 6 (JOIN) | 10 dk
+25.11.2026 | lambda ısınması (isinma_lambda.py) | 15 dk
+25.11.2026 | #20 çiftlik alıştırması (ciftlik_map_filter.py) | 45 dk
+25.11.2026 | SQLBolt ders 7 (OUTER JOIN) | 50 dk
+25.11.2026 | video 21 (input) + v21.py | 30 dk
+sonraki adim: SQLBolt ders 8 + input ısınması + video 22
