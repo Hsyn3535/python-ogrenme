@@ -20,4 +20,7 @@
 25.11.2026 | #20 çiftlik alıştırması (ciftlik_map_filter.py) | 45 dk
 25.11.2026 | SQLBolt ders 7 (OUTER JOIN) | 50 dk
 25.11.2026 | video 21 (input) + v21.py | 30 dk
-sonraki adim: SQLBolt ders 8 + input ısınması + video 22
+28.11.2026 | SQLBolt ders 8 (NULL) | 12 dk
+28.11.2026 | input ısınması (isinma_input.py) | 35 dk
+28.11.2026 | video 22 (girdi kontrolü) + v22.py | 30 dk
+sonraki adim: SQLBolt ders 9 + #21-22 çiftlik alıştırması + video 23

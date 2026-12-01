@@ -143,3 +143,17 @@ SELECT * FROM Buildings;
 SELECT DISTINCT building_name, Role FROM buildings
 LEFT JOIN employees
     ON Buildings.Building_name = Employees.Building;
+
+
+--SQL Lesson 8: A short note on NULLs
+
+
+--Find the name and role of all employees who have not been assigned to a building 
+SELECT Name, Role FROM employees
+WHERE Building IS NULL;
+
+--Find the names of the buildings that hold no employees
+SELECT building_name FROM Buildings
+LEFT JOIN Employees
+    ON Buildings.Building_name = Employees.Building
+WHERE Employees.Building IS NULL;
