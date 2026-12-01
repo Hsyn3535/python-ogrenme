@@ -157,3 +157,22 @@ SELECT building_name FROM Buildings
 LEFT JOIN Employees
     ON Buildings.Building_name = Employees.Building
 WHERE Employees.Building IS NULL;
+
+
+--SQL Lesson 9: Queries with expressions
+
+
+--List all movies and their combined sales in millions of dollars 
+SELECT Title,(domestic_sales + international_sales)/1000000 AS Combined_sales_millions
+FROM Boxoffice
+INNER JOIN Movies
+    ON boxoffice.movie_id = movies.id;
+
+--List all movies and their ratings in percent
+SELECT Title, Rating*10 AS Rating_percent FROM movies
+INNER JOIN Boxoffice
+    ON boxoffice.movie_id = movies.id;
+
+--List all movies that were released on even number years
+SELECT Title, Year FROM movies
+WHERE Year % 2 = 0;

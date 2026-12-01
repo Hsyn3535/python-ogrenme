@@ -23,4 +23,6 @@
 28.11.2026 | SQLBolt ders 8 (NULL) | 12 dk
 28.11.2026 | input ısınması (isinma_input.py) | 35 dk
 28.11.2026 | video 22 (girdi kontrolü) + v22.py | 30 dk
-sonraki adim: SQLBolt ders 9 + #21-22 çiftlik alıştırması + video 23
+01.12.2026 | SQLBolt ders 9 (expressions) | 22 dk
+01.12.2026 | #21-22 çiftlik alıştırması (ciftlik_input.py) | 60 dk
+sonraki adim: SQLBolt ders 10 + video 23
