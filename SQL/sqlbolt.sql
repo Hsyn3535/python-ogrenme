@@ -176,3 +176,18 @@ INNER JOIN Boxoffice
 --List all movies that were released on even number years
 SELECT Title, Year FROM movies
 WHERE Year % 2 = 0;
+
+
+--SQL Lesson 10: Queries with aggregates (Pt. 1)
+
+
+--Find the longest time that an employee has been at the studio 
+SELECT MAX(Years_employed) AS en_fazla_kalan FROM employees;
+
+--For each role, find the average number of years employed by employees in that role
+SELECT Role, AVG(Years_employed) AS ortalama_yil FROM employees
+GROUP BY Role;
+
+--Find the total number of employee years worked in each building
+SELECT Building, SUM(Years_employed) AS toplam_yil FROM employees
+GROUP BY Building;
