@@ -191,3 +191,27 @@ GROUP BY Role;
 --Find the total number of employee years worked in each building
 SELECT Building, SUM(Years_employed) AS toplam_yil FROM employees
 GROUP BY Building;
+
+
+--SQL Lesson 11: Queries with aggregates (Pt. 2)
+
+
+--Find the number of Artists in the studio (without a HAVING clause)
+SELECT COUNT(Role) AS TOPLAM FROM employees
+WHERE Role = 'Artist';
+
+--Find the number of Employees of each role in the studio
+SELECT role, COUNT(*) AS calisan_sayisi
+FROM employees
+GROUP BY role;
+
+--Find the total number of years employed by all Engineers
+SELECT SUM(years_employed) AS TOPLAM
+FROM employees
+WHERE Role = 'Engineer';
+
+--Ek (HAVING): Çalışan sayısı 3'ten fazla olan rolleri ve çalışan sayılarını bul
+SELECT Role, COUNT(Role) AS TOPLAM
+FROM employees
+GROUP BY Role
+HAVING COUNT(Role) > 3;

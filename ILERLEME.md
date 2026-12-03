@@ -27,4 +27,6 @@
 01.12.2026 | #21-22 çiftlik alıştırması (ciftlik_input.py) | 60 dk
 02.12.2026 | SQLBolt ders 10 (aggregates) | 14 dk
 02.12.2026 | video 23 (try/except) + v23.py (video sabah telefonda, yazma) | 25 dk
-sonraki adim: SQLBolt ders 11 + video 24 (Modül 3 quiz)
+03.12.2026 | SQLBolt ders 11 (HAVING) | 30 dk
+03.12.2026 | #24 Modül 3 quiz (v24_quiz.py, bakmadan) | 40 dk
+sonraki adim: SQLBolt ders 12 + try/except alıştırması + video 25 (class)
