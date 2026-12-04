@@ -215,3 +215,33 @@ SELECT Role, COUNT(Role) AS TOPLAM
 FROM employees
 GROUP BY Role
 HAVING COUNT(Role) > 3;
+
+
+--SQL Lesson 12: Order of execution of a Query
+
+
+--Find the number of movies each director has directed
+SELECT Director, COUNT(Director) AS film_sayisi
+FROM movies
+GROUP BY Director;
+
+--Find the total domestic and international sales that can be attributed to each director
+SELECT Director, SUM(boxoffice.domestic_sales + boxoffice.international_sales) AS satislar
+FROM movies
+INNER JOIN Boxoffice
+    ON boxoffice.movie_id = movies.id
+GROUP BY Director;
+
+
+--SQL Lesson 13: Inserting rows
+
+
+--Add the studio's new production, Toy Story 4 to the list of movies (you can use any director)
+INSERT INTO Movies
+(Title)
+VALUES ('Toy Story 4');
+
+--Toy Story 4 has been released to critical acclaim! It had a rating of 8.7, and made 340 million domestically and 270 million internationally. Add the record to the BoxOffice table
+INSERT INTO Boxoffice
+(Movie_id, Rating, domestic_sales, international_sales)
+VALUES(15,8.7,340000000,270000000);

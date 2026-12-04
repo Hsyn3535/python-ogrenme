@@ -29,4 +29,7 @@
 02.12.2026 | video 23 (try/except) + v23.py (video sabah telefonda, yazma) | 25 dk
 03.12.2026 | SQLBolt ders 11 (HAVING) | 30 dk
 03.12.2026 | #24 Modül 3 quiz (v24_quiz.py, bakmadan) | 40 dk
-sonraki adim: SQLBolt ders 12 + try/except alıştırması + video 25 (class)
+04.12.2026 | SQLBolt ders 12 (order of execution) | 8 dk
+04.12.2026 | try/except çiftlik alıştırması (ciftlik_try.py) | 120 dk
+04.12.2026 | SQLBolt ders 13 (INSERT) | 10 dk
+sonraki adim: SQLBolt ders 14 + kısa try ısınması + video 25 (class)
