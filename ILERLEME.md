@@ -32,4 +32,7 @@
 04.12.2026 | SQLBolt ders 12 (order of execution) | 8 dk
 04.12.2026 | try/except çiftlik alıştırması (ciftlik_try.py) | 120 dk
 04.12.2026 | SQLBolt ders 13 (INSERT) | 10 dk
-sonraki adim: SQLBolt ders 14 + kısa try ısınması + video 25 (class)
+05.12.2026 | SQLBolt ders 14 (UPDATE) | 15 dk
+05.12.2026 | try ısınması (isinma_try.py) | 40 dk
+05.12.2026 | video 25 (class giriş) + v25.py | 45 dk
+sonraki adim: SQLBolt ders 15 + video 26 (class metodları)
