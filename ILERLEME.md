@@ -35,4 +35,8 @@
 05.12.2026 | SQLBolt ders 14 (UPDATE) | 15 dk
 05.12.2026 | try ısınması (isinma_try.py) | 40 dk
 05.12.2026 | video 25 (class giriş) + v25.py | 45 dk
-sonraki adim: SQLBolt ders 15 + video 26 (class metodları)
+07.12.2026 | SQLBolt ders 15 (DELETE) | 5 dk
+07.12.2026 | video 26 (class metodları) + v25-26.py | 40 dk
+07.12.2026 | class mini alıştırma (alistirma_class1.py) | 52 dk
+07.12.2026 | video 27 (__repr__, kalıtım) + v25-26-27.py | 30 dk
+sonraki adim: SQLBolt ders 16 + İnek sınıfı alıştırması (alistirma_inek.py), sonra video 28
