@@ -40,4 +40,7 @@
 07.12.2026 | class mini alıştırma (alistirma_class1.py) | 52 dk
 07.12.2026 | video 27 (__repr__, kalıtım) + v25-26-27.py | 30 dk
 08.12.2026 | İnek sınıfı alıştırması (alistirma_inek.py) | 125 dk
-sonraki adim: SQLBolt ders 16 + video 28
+10.12.2026 | SQLBolt ders 16 (CREATE TABLE) | 10 dk
+10.12.2026 | video 28 (os, dosya ve klasör) | 40 dk
+10.12.2026 | dosya alıştırması (alistirma_dosya.py) | 120 dk
+sonraki adim: SQLBolt ders 17 + Kaggle Pandas ders 1 (playlist #28'de bırakıldı)
