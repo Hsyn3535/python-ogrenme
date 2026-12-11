@@ -48,4 +48,5 @@
 11.12.2026 | Kaggle Pandas ders 1 anlatım (ders1_okuma_yazma.py) | 25 dk
 11.12.2026 | Kaggle Pandas ders 1 alıştırma | 25 dk
 11.12.2026 | çiftlik alıştırması (alistirma_ders1.py) | 40 dk
-sonraki adim: Kaggle Pandas ders 2 (Indexing, Selecting & Assigning) + SQL'de sıradaki kaynak konuşulacak
+11.12.2026 | Kaggle Pandas ders 2 anlatım (ders2_secme_atama.py) | 30 dk
+sonraki adim: Kaggle Pandas ders 2 alıştırma + ders 2 çiftlik alıştırması + SQL'de sıradaki kaynak konuşulacak
