@@ -294,3 +294,30 @@ CREATE TABLE Database (
     Version FLOAT,
     Download_count INTEGER
 );
+
+
+--SQL Lesson 17: Altering tables
+
+
+--Add a column named Aspect_ratio with a FLOAT data type to store the aspect-ratio each movie was released in. 
+ALTER TABLE Movies
+    ADD COLUMN Aspect_ratio FLOAT;
+
+--Add another column named Language with a TEXT data type to store the language that the movie was released in. Ensure that the default for this language is English.
+ALTER TABLE Movies
+    ADD COLUMN Language TEXT
+        default English;
+
+
+
+--SQL Lesson 18: Dropping tables
+
+
+--We've sadly reached the end of our lessons, lets clean up by removing the Movies table
+DROP TABLE IF EXISTS Movies;
+
+--And drop the BoxOffice table as well
+DROP TABLE IF EXISTS Boxoffice;
+
+
+--SQL Lesson X: To infinity and beyond!

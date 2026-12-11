@@ -43,4 +43,9 @@
 10.12.2026 | SQLBolt ders 16 (CREATE TABLE) | 10 dk
 10.12.2026 | video 28 (os, dosya ve klasör) | 40 dk
 10.12.2026 | dosya alıştırması (alistirma_dosya.py) | 120 dk
-sonraki adim: SQLBolt ders 17 + Kaggle Pandas ders 1 (playlist #28'de bırakıldı)
+11.12.2026 | SQLBolt ders 17 (ALTER TABLE) | 7 dk
+11.12.2026 | SQLBolt ders 18 (DROP TABLE), SQLBolt bitti | 4 dk
+11.12.2026 | Kaggle Pandas ders 1 anlatım (ders1_okuma_yazma.py) | 25 dk
+11.12.2026 | Kaggle Pandas ders 1 alıştırma | 25 dk
+11.12.2026 | çiftlik alıştırması (alistirma_ders1.py) | 40 dk
+sonraki adim: Kaggle Pandas ders 2 (Indexing, Selecting & Assigning) + SQL'de sıradaki kaynak konuşulacak
