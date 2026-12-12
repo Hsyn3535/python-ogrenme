@@ -49,4 +49,6 @@
 11.12.2026 | Kaggle Pandas ders 1 alıştırma | 25 dk
 11.12.2026 | çiftlik alıştırması (alistirma_ders1.py) | 40 dk
 11.12.2026 | Kaggle Pandas ders 2 anlatım (ders2_secme_atama.py) | 30 dk
-sonraki adim: Kaggle Pandas ders 2 alıştırma + ders 2 çiftlik alıştırması + SQL'de sıradaki kaynak konuşulacak
+12.12.2026 | DataLemur 202 (SUM, AVG, COUNT) | 30 dk
+12.12.2026 | Kaggle Pandas ders 2 alıştırma | 45 dk
+sonraki adim: DataLemur 203 (GROUP BY) + ders 2 çiftlik alıştırması
