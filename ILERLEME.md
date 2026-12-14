@@ -51,4 +51,7 @@
 11.12.2026 | Kaggle Pandas ders 2 anlatım (ders2_secme_atama.py) | 30 dk
 12.12.2026 | DataLemur 202 (SUM, AVG, COUNT) | 30 dk
 12.12.2026 | Kaggle Pandas ders 2 alıştırma | 45 dk
-sonraki adim: DataLemur 203 (GROUP BY) + ders 2 çiftlik alıştırması
+14.12.2026 | DataLemur 203 (GROUP BY) | 18 dk
+14.12.2026 | çiftlik alıştırması (alistirma_ders2.py) | 50 dk
+14.12.2026 | Kaggle Pandas ders 3 anlatım (ders3_ozet_map.py) | 25 dk
+sonraki adim: DataLemur 204 (HAVING) + Kaggle Pandas ders 3 alıştırma; 204 sonrası Forest verisiyle SQL
