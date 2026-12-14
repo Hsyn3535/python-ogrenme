@@ -30,4 +30,27 @@ FROM stock_prices
 WHERE ticker = 'NFLX';
 
 
+--203 SQL GROUP BY 
+
+
+--For every FAANG stock in the stock_prices dataset, write a SQL query to find the lowest price each stock ever opened at? 
+--Be sure to also order your results by price, in descending order.
+SELECT 
+  ticker,
+  MIN(open)
+FROM stock_prices
+GROUP BY ticker
+ORDER BY min desc;
+
+
+--uppose you are given a table of candidates and their skills. How many candidates possess each of the different skills? ,
+--Sort your answers based on the count of candidates, from highest to lowest.
+SELECT
+  skill,
+  COUNT(skill)
+FROM candidates
+GROUP BY skill
+ORDER BY count DESC;
+
+
 --
