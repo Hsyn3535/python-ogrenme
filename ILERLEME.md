@@ -54,4 +54,9 @@
 14.12.2026 | DataLemur 203 (GROUP BY) | 18 dk
 14.12.2026 | çiftlik alıştırması (alistirma_ders2.py) | 50 dk
 14.12.2026 | Kaggle Pandas ders 3 anlatım (ders3_ozet_map.py) | 25 dk
-sonraki adim: DataLemur 204 (HAVING) + Kaggle Pandas ders 3 alıştırma; 204 sonrası Forest verisiyle SQL
+15.12.2026 | DataLemur 204 (HAVING) | 25 dk
+15.12.2026 | Kaggle Pandas ders 3 alıştırma | 45 dk
+16.12.2026 | Forest SQL alıştırması (forest_alistirma1.py, DuckDB) | 70 dk
+16.12.2026 | DataLemur 205 (DISTINCT) | 20 dk
+16.12.2026 | Kaggle Pandas ders 4 anlatım (ders4_gruplama_siralama.py) | 60 dk
+sonraki adim: Kaggle Pandas ders 4 alıştırma, ders 3 çiftlik alıştırması (atlanmıştı), DataLemur 206 (ARITHMETIC)

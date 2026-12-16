@@ -26,4 +26,3 @@ sut_degerleri = pd.read_csv(r"C:\Users\Administrator\Desktop\python-ogrenme\02-p
 
 print(sut_degerleri)
 
-

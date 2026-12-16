@@ -1,0 +1,922 @@
+Start Time,End Time,Tag,Note,Tree Type,Is Success
+Wed May 31 19:20:48 GMT+03:00 2023,Wed May 31 19:50:48 GMT+03:00 2023,Ders,,Yıldız Mercan,true
+Wed May 31 21:18:47 GMT+03:00 2023,Wed May 31 21:19:02 GMT+03:00 2023,Ayar Kaldırıldı,,Sedir Ağacı,false
+Wed May 31 21:19:24 GMT+03:00 2023,Wed May 31 21:44:24 GMT+03:00 2023,Ders,,Sedir Ağacı,true
+Sat Jul 01 09:01:06 GMT+03:00 2023,Sat Jul 01 09:26:06 GMT+03:00 2023,Ders,,Yıldız Mercan,true
+Sat Jul 01 11:32:45 GMT+03:00 2023,Sat Jul 01 11:57:45 GMT+03:00 2023,Ders,,Yıldız Mercan,true
+Sat Jul 01 12:26:07 GMT+03:00 2023,Sat Jul 01 13:11:07 GMT+03:00 2023,Ders,,Yıldız Mercan,true
+Sat Jul 01 13:12:56 GMT+03:00 2023,Sat Jul 01 13:57:56 GMT+03:00 2023,Ders,,Yıldız Mercan,true
+Sat Jul 01 15:45:35 GMT+03:00 2023,Sat Jul 01 16:10:35 GMT+03:00 2023,Ders,,Yıldız Mercan,true
+Sat Jul 01 16:38:03 GMT+03:00 2023,Sat Jul 01 17:03:03 GMT+03:00 2023,Ders,,Yıldız Mercan,true
+Sat Jul 01 17:03:14 GMT+03:00 2023,Sat Jul 01 17:28:14 GMT+03:00 2023,Ders,,Yıldız Mercan,true
+Sun Jul 02 12:45:29 GMT+03:00 2023,Sun Jul 02 13:25:31 GMT+03:00 2023,Ders,,Yıldız Mercan,true
+Sun Jul 02 14:58:32 GMT+03:00 2023,Sun Jul 02 15:43:32 GMT+03:00 2023,Ders,,Yıldız Mercan,true
+Mon Jul 03 11:46:06 GMT+03:00 2023,Mon Jul 03 12:31:06 GMT+03:00 2023,Ders,,Yıldız Mercan,true
+Mon Jul 03 12:32:00 GMT+03:00 2023,Mon Jul 03 12:47:00 GMT+03:00 2023,Dinlenme,,Yıldız Mercan,true
+Tue Jul 04 11:15:32 GMT+03:00 2023,Tue Jul 04 12:00:32 GMT+03:00 2023,Ders,,Yıldız Mercan,true
+Tue Jul 04 12:52:09 GMT+03:00 2023,Tue Jul 04 13:27:11 GMT+03:00 2023,Ders,,Yıldız Mercan,true
+Sat Dec 09 14:29:30 GMT+03:00 2023,Sat Dec 09 14:54:30 GMT+03:00 2023,Ders,,Sedir Ağacı,true
+Sat Dec 09 15:00:20 GMT+03:00 2023,Sat Dec 09 15:25:20 GMT+03:00 2023,Ders,,Sedir Ağacı,true
+Sat Dec 09 15:32:43 GMT+03:00 2023,Sat Dec 09 15:57:43 GMT+03:00 2023,Ders,,Sedir Ağacı,true
+Tue Dec 12 16:14:49 GMT+03:00 2023,Tue Dec 12 16:39:49 GMT+03:00 2023,Ders,,Sedir Ağacı,true
+Tue Dec 12 18:58:58 GMT+03:00 2023,Tue Dec 12 19:24:19 GMT+03:00 2023,Ders,,Yıldız Mercan,true
+Tue Dec 12 19:34:07 GMT+03:00 2023,Tue Dec 12 20:01:13 GMT+03:00 2023,Ders,,Yıldız Mercan,true
+Tue Dec 12 21:31:50 GMT+03:00 2023,Tue Dec 12 22:11:50 GMT+03:00 2023,Ayar Kaldırıldı,,Yıldız Mercan,true
+Wed Dec 13 07:03:31 GMT+03:00 2023,Wed Dec 13 08:03:31 GMT+03:00 2023,Ayar Kaldırıldı,,Çalı,true
+Wed Dec 13 17:20:50 GMT+03:00 2023,Wed Dec 13 17:50:50 GMT+03:00 2023,Dinlenme,,Mor Salkım,true
+Wed Dec 13 18:24:26 GMT+03:00 2023,Wed Dec 13 18:54:44 GMT+03:00 2023,Ders,,Mor Salkım,true
+Wed Dec 13 19:04:32 GMT+03:00 2023,Wed Dec 13 19:29:50 GMT+03:00 2023,Ders,,Mor Salkım,true
+Wed Dec 13 19:35:30 GMT+03:00 2023,Wed Dec 13 20:00:47 GMT+03:00 2023,Ders,,Mor Salkım,true
+Wed Dec 13 20:15:19 GMT+03:00 2023,Wed Dec 13 20:40:19 GMT+03:00 2023,Ders,,Mor Salkım,true
+Wed Dec 13 21:35:01 GMT+03:00 2023,Wed Dec 13 22:15:01 GMT+03:00 2023,Ayar Kaldırıldı,,Mor Salkım,true
+Thu Dec 14 07:07:11 GMT+03:00 2023,Thu Dec 14 08:07:11 GMT+03:00 2023,Ayar Kaldırıldı,,Mor Salkım,true
+Thu Dec 14 13:59:15 GMT+03:00 2023,Thu Dec 14 14:25:17 GMT+03:00 2023,Ders,,Mor Salkım,true
+Thu Dec 14 14:37:20 GMT+03:00 2023,Thu Dec 14 15:03:39 GMT+03:00 2023,Ders,,Mor Salkım,true
+Thu Dec 14 15:14:50 GMT+03:00 2023,Thu Dec 14 15:39:50 GMT+03:00 2023,Ders,,Mor Salkım,true
+Thu Dec 14 15:40:24 GMT+03:00 2023,Thu Dec 14 15:50:24 GMT+03:00 2023,Dinlenme,,Mor Salkım,true
+Thu Dec 14 21:53:51 GMT+03:00 2023,Thu Dec 14 22:33:51 GMT+03:00 2023,Ayar Kaldırıldı,,Mor Salkım,true
+Fri Dec 15 10:04:19 GMT+03:00 2023,Fri Dec 15 11:04:19 GMT+03:00 2023,Ayar Kaldırıldı,,Mor Salkım,true
+Fri Dec 15 12:07:39 GMT+03:00 2023,Fri Dec 15 12:32:55 GMT+03:00 2023,Ayar Kaldırıldı,,Mor Salkım,true
+Fri Dec 15 12:39:15 GMT+03:00 2023,Fri Dec 15 13:04:15 GMT+03:00 2023,Ayar Kaldırıldı,,Mor Salkım,true
+Sat Dec 16 11:42:46 GMT+03:00 2023,Sat Dec 16 12:42:46 GMT+03:00 2023,Ayar Kaldırıldı,,Çalı,true
+Sat Dec 16 13:54:14 GMT+03:00 2023,Sat Dec 16 14:24:14 GMT+03:00 2023,Ayar Kaldırıldı,,Tada Heykeli,true
+Sat Dec 16 14:30:25 GMT+03:00 2023,Sat Dec 16 14:56:49 GMT+03:00 2023,Ders,,Mor Salkım,true
+Sat Dec 16 15:05:51 GMT+03:00 2023,Sat Dec 16 15:33:58 GMT+03:00 2023,Ders,,Yıldız Mercan,true
+Sat Dec 16 15:59:45 GMT+03:00 2023,Sat Dec 16 16:24:45 GMT+03:00 2023,Ders,,Çalı,true
+Sat Dec 16 16:37:18 GMT+03:00 2023,Sat Dec 16 17:37:18 GMT+03:00 2023,yemek,,Mor Salkım,true
+Mon Dec 18 18:16:54 GMT+03:00 2023,Mon Dec 18 18:46:54 GMT+03:00 2023,Dinlenme,,Yıldız Mercan,true
+Mon Dec 18 18:47:15 GMT+03:00 2023,Mon Dec 18 18:57:15 GMT+03:00 2023,Dinlenme,,Yıldız Mercan,true
+Wed Dec 20 16:53:00 GMT+03:00 2023,Wed Dec 20 17:23:00 GMT+03:00 2023,Dinlenme,,Mor Salkım,true
+Wed Dec 20 23:04:40 GMT+03:00 2023,Wed Dec 20 23:44:40 GMT+03:00 2023,Ayar Kaldırıldı,,Mor Salkım,true
+Fri Dec 22 11:54:49 GMT+03:00 2023,Fri Dec 22 12:24:49 GMT+03:00 2023,Kitap,,Mor Salkım,true
+Fri Dec 22 14:29:24 GMT+03:00 2023,Fri Dec 22 14:56:15 GMT+03:00 2023,Ders,,Mor Salkım,true
+Fri Dec 22 15:21:11 GMT+03:00 2023,Fri Dec 22 15:49:05 GMT+03:00 2023,Ders,,Mor Salkım,true
+Sat Dec 30 22:06:18 GMT+03:00 2023,Sat Dec 30 22:46:18 GMT+03:00 2023,Ayar Kaldırıldı,,Mor Salkım,true
+Sun Dec 31 15:24:39 GMT+03:00 2023,Sun Dec 31 15:49:39 GMT+03:00 2023,Ders,,Yıldız Mercan,true
+Mon Jan 01 22:13:57 GMT+03:00 2024,Mon Jan 01 22:53:57 GMT+03:00 2024,Ayar Kaldırıldı,,Yıldız Mercan,true
+Wed Jan 03 19:13:59 GMT+03:00 2024,Wed Jan 03 20:13:59 GMT+03:00 2024,oyun,,Mor Salkım,true
+Wed Jan 03 21:27:29 GMT+03:00 2024,Wed Jan 03 21:52:29 GMT+03:00 2024,Ders,,Mor Salkım,true
+Wed Jan 03 22:38:43 GMT+03:00 2024,Wed Jan 03 23:18:43 GMT+03:00 2024,Ayar Kaldırıldı,,Mor Salkım,true
+Thu Jan 04 12:16:26 GMT+03:00 2024,Thu Jan 04 12:41:26 GMT+03:00 2024,Ders,,Mor Salkım,true
+Thu Jan 04 12:55:28 GMT+03:00 2024,Thu Jan 04 13:20:34 GMT+03:00 2024,Ders,,Mor Salkım,true
+Thu Jan 04 13:55:40 GMT+03:00 2024,Thu Jan 04 14:22:37 GMT+03:00 2024,Ders,,Mor Salkım,true
+Thu Jan 04 14:52:44 GMT+03:00 2024,Thu Jan 04 15:32:44 GMT+03:00 2024,Ders,,Mor Salkım,true
+Thu Jan 04 15:36:58 GMT+03:00 2024,Thu Jan 04 16:01:58 GMT+03:00 2024,Ders,,Mor Salkım,true
+Thu Jan 04 16:47:29 GMT+03:00 2024,Thu Jan 04 17:28:23 GMT+03:00 2024,Dinlenme,,Çalı,true
+Thu Jan 04 18:19:12 GMT+03:00 2024,Thu Jan 04 19:05:29 GMT+03:00 2024,Ders,,Mor Salkım,true
+Thu Jan 04 19:13:11 GMT+03:00 2024,Thu Jan 04 19:38:11 GMT+03:00 2024,Ders,,Mor Salkım,true
+Thu Jan 04 20:41:43 GMT+03:00 2024,Thu Jan 04 21:10:39 GMT+03:00 2024,Ders,,Mor Salkım,true
+Thu Jan 04 21:19:10 GMT+03:00 2024,Thu Jan 04 21:44:10 GMT+03:00 2024,Ders,,Mor Salkım,true
+Thu Jan 04 21:53:57 GMT+03:00 2024,Thu Jan 04 22:18:57 GMT+03:00 2024,Ders,,Mor Salkım,true
+Thu Jan 04 22:59:23 GMT+03:00 2024,Thu Jan 04 23:59:23 GMT+03:00 2024,Ayar Kaldırıldı,,Mor Salkım,true
+Fri Jan 05 11:44:13 GMT+03:00 2024,Fri Jan 05 12:44:13 GMT+03:00 2024,Ayar Kaldırıldı,,Yıldız Mercan,true
+Fri Jan 05 13:18:29 GMT+03:00 2024,Fri Jan 05 13:43:29 GMT+03:00 2024,Ders,,Mor Salkım,true
+Fri Jan 05 14:06:43 GMT+03:00 2024,Fri Jan 05 14:31:43 GMT+03:00 2024,Ders,,Mor Salkım,true
+Fri Jan 05 14:40:15 GMT+03:00 2024,Fri Jan 05 15:08:13 GMT+03:00 2024,Ders,,Mor Salkım,true
+Fri Jan 05 15:35:02 GMT+03:00 2024,Fri Jan 05 16:00:02 GMT+03:00 2024,Ders,,Mor Salkım,true
+Fri Jan 05 17:50:09 GMT+03:00 2024,Fri Jan 05 18:05:09 GMT+03:00 2024,Dinlenme,,Çalı,true
+Fri Jan 05 18:28:39 GMT+03:00 2024,Fri Jan 05 18:53:39 GMT+03:00 2024,Ders,,Çalı,true
+Fri Jan 05 18:59:40 GMT+03:00 2024,Fri Jan 05 19:24:40 GMT+03:00 2024,Ders,,Mor Salkım,true
+Fri Jan 05 23:02:49 GMT+03:00 2024,Sat Jan 06 00:02:49 GMT+03:00 2024,Ayar Kaldırıldı,,Mor Salkım,true
+Sat Jan 06 13:27:05 GMT+03:00 2024,Sat Jan 06 13:52:05 GMT+03:00 2024,Ders,,Altın Trompet Ağacı,true
+Sat Jan 06 14:01:15 GMT+03:00 2024,Sat Jan 06 14:26:15 GMT+03:00 2024,Ders,,Altın Trompet Ağacı,true
+Sat Jan 06 14:27:55 GMT+03:00 2024,Sat Jan 06 14:52:55 GMT+03:00 2024,Ders,,Altın Trompet Ağacı,true
+Sat Jan 06 14:55:14 GMT+03:00 2024,Sat Jan 06 15:10:14 GMT+03:00 2024,Dinlenme,,Sedir Ağacı,true
+Sat Jan 06 15:43:02 GMT+03:00 2024,Sat Jan 06 16:08:02 GMT+03:00 2024,Ders,,Mor Salkım,true
+Sat Jan 06 16:41:24 GMT+03:00 2024,Sat Jan 06 17:01:24 GMT+03:00 2024,yemek,,Çalı,true
+Sat Jan 06 17:13:12 GMT+03:00 2024,Sat Jan 06 17:38:12 GMT+03:00 2024,Ders,,Altın Trompet Ağacı,true
+Sat Jan 06 18:27:41 GMT+03:00 2024,Sat Jan 06 18:52:41 GMT+03:00 2024,Ders,,Mor Salkım,true
+Sat Jan 06 18:53:46 GMT+03:00 2024,Sat Jan 06 19:53:46 GMT+03:00 2024,oyun,,Altın Trompet Ağacı,true
+Sat Jan 06 22:57:57 GMT+03:00 2024,Sat Jan 06 23:57:57 GMT+03:00 2024,Ayar Kaldırıldı,,Altın Trompet Ağacı,true
+Sun Jan 07 14:23:37 GMT+03:00 2024,Sun Jan 07 14:48:37 GMT+03:00 2024,Ders,,Mor Salkım,true
+Sun Jan 07 14:55:37 GMT+03:00 2024,Sun Jan 07 15:20:37 GMT+03:00 2024,Ders,,Altın Trompet Ağacı,true
+Sun Jan 07 15:42:34 GMT+03:00 2024,Sun Jan 07 16:07:34 GMT+03:00 2024,Ders,,Altın Trompet Ağacı,true
+Mon Jan 08 22:13:58 GMT+03:00 2024,Mon Jan 08 23:13:58 GMT+03:00 2024,Ayar Kaldırıldı,,Altın Trompet Ağacı,true
+Tue Jan 09 19:16:34 GMT+03:00 2024,Tue Jan 09 19:41:34 GMT+03:00 2024,Ders,,Altın Trompet Ağacı,true
+Tue Jan 09 19:57:51 GMT+03:00 2024,Tue Jan 09 20:22:51 GMT+03:00 2024,Ders,,Mor Salkım,true
+Tue Jan 09 20:53:58 GMT+03:00 2024,Tue Jan 09 21:18:58 GMT+03:00 2024,Ders,,Altın Trompet Ağacı,true
+Tue Jan 09 21:20:02 GMT+03:00 2024,Tue Jan 09 21:45:02 GMT+03:00 2024,Ders,,Mor Salkım,true
+Tue Jan 09 22:36:51 GMT+03:00 2024,Tue Jan 09 23:01:51 GMT+03:00 2024,Ders,,Altın Trompet Ağacı,true
+Tue Jan 09 23:03:34 GMT+03:00 2024,Tue Jan 09 23:28:34 GMT+03:00 2024,Ders,,Mor Salkım,true
+Wed Jan 10 00:35:07 GMT+03:00 2024,Wed Jan 10 01:00:07 GMT+03:00 2024,Ders,,Altın Trompet Ağacı,true
+Wed Jan 10 17:48:17 GMT+03:00 2024,Wed Jan 10 18:13:17 GMT+03:00 2024,Ders,,Altın Trompet Ağacı,true
+Wed Jan 10 18:14:25 GMT+03:00 2024,Wed Jan 10 18:39:25 GMT+03:00 2024,Ders,,Mor Salkım,true
+Wed Jan 10 18:50:14 GMT+03:00 2024,Wed Jan 10 19:21:12 GMT+03:00 2024,Ders,,Mor Salkım,true
+Wed Jan 10 19:48:28 GMT+03:00 2024,Wed Jan 10 20:13:28 GMT+03:00 2024,Ders,,Altın Trompet Ağacı,true
+Wed Jan 10 20:16:27 GMT+03:00 2024,Wed Jan 10 20:41:27 GMT+03:00 2024,Ders,,Mor Salkım,true
+Wed Jan 10 20:43:01 GMT+03:00 2024,Wed Jan 10 21:08:01 GMT+03:00 2024,Ders,,Altın Trompet Ağacı,true
+Wed Jan 10 21:27:51 GMT+03:00 2024,Wed Jan 10 21:52:51 GMT+03:00 2024,Ders,,Altın Trompet Ağacı,true
+Wed Jan 10 22:21:44 GMT+03:00 2024,Wed Jan 10 22:46:44 GMT+03:00 2024,Ders,,Altın Trompet Ağacı,true
+Wed Jan 10 23:14:54 GMT+03:00 2024,Wed Jan 10 23:39:54 GMT+03:00 2024,Ders,,Mor Salkım,true
+Wed Jan 10 23:41:14 GMT+03:00 2024,Thu Jan 11 00:06:14 GMT+03:00 2024,Ders,,Mor Salkım,true
+Thu Jan 11 12:28:20 GMT+03:00 2024,Thu Jan 11 12:58:20 GMT+03:00 2024,Ayar Kaldırıldı,,Çalı,true
+Sat Jan 13 15:56:02 GMT+03:00 2024,Sat Jan 13 16:21:02 GMT+03:00 2024,Ders,,Kamelya,true
+Sat Jan 13 20:30:26 GMT+03:00 2024,Sat Jan 13 20:55:26 GMT+03:00 2024,Ders,,Mantar,true
+Sat Jan 13 21:06:31 GMT+03:00 2024,Sat Jan 13 21:31:31 GMT+03:00 2024,Ders,,Balkabağı,true
+Sat Jan 13 21:41:38 GMT+03:00 2024,Sat Jan 13 22:06:38 GMT+03:00 2024,Ders,,Kamelya,true
+Sat Jan 13 22:08:21 GMT+03:00 2024,Sat Jan 13 22:33:21 GMT+03:00 2024,Ders,,Mor Salkım,true
+Sat Jan 13 23:10:57 GMT+03:00 2024,Sat Jan 13 23:35:57 GMT+03:00 2024,Ders,,Altın Trompet Ağacı,true
+Sat Jan 13 23:37:26 GMT+03:00 2024,Sun Jan 14 00:02:26 GMT+03:00 2024,Ders,,Mantar,true
+Thu Mar 28 18:09:24 GMT+03:00 2024,Thu Mar 28 19:36:44 GMT+03:00 2024,Spor,,Kamelya,true
+Wed Apr 03 21:21:26 GMT+03:00 2024,Wed Apr 03 21:47:11 GMT+03:00 2024,Ders,,Kamelya,true
+Wed Apr 03 21:52:53 GMT+03:00 2024,Wed Apr 03 22:17:53 GMT+03:00 2024,Ders,,Altın Trompet Ağacı,true
+Thu Apr 04 17:39:21 GMT+03:00 2024,Thu Apr 04 19:15:25 GMT+03:00 2024,Spor,,Altın Trompet Ağacı,true
+Thu Apr 04 20:12:06 GMT+03:00 2024,Thu Apr 04 20:27:06 GMT+03:00 2024,Dinlenme,,Kamelya,true
+Thu Apr 04 20:42:14 GMT+03:00 2024,Thu Apr 04 21:07:14 GMT+03:00 2024,Ders,,Kamelya,true
+Thu Apr 04 21:30:26 GMT+03:00 2024,Thu Apr 04 21:55:26 GMT+03:00 2024,Ders,,Kamelya,true
+Sat Apr 06 11:01:48 GMT+03:00 2024,Sat Apr 06 12:01:48 GMT+03:00 2024,Ayar Kaldırıldı,,Altın Trompet Ağacı,true
+Sat Apr 06 12:28:07 GMT+03:00 2024,Sat Apr 06 12:53:07 GMT+03:00 2024,Ders,,Balkabağı,true
+Sat Apr 06 14:33:11 GMT+03:00 2024,Sat Apr 06 15:47:47 GMT+03:00 2024,Spor,,Mantar,true
+Sat Apr 06 17:04:50 GMT+03:00 2024,Sat Apr 06 17:33:34 GMT+03:00 2024,Ders,,Mantar,true
+Sat Apr 06 17:46:13 GMT+03:00 2024,Sat Apr 06 18:11:13 GMT+03:00 2024,Ders,,Çalı,true
+Sat Apr 06 18:17:26 GMT+03:00 2024,Sat Apr 06 18:47:26 GMT+03:00 2024,yemek,,Kamelya,true
+Sat Apr 06 19:09:07 GMT+03:00 2024,Sat Apr 06 19:34:07 GMT+03:00 2024,Ders,,Kamelya,true
+Sat Apr 06 20:38:47 GMT+03:00 2024,Sat Apr 06 21:03:47 GMT+03:00 2024,Ders,,Mor Salkım,true
+Sat Apr 06 22:11:09 GMT+03:00 2024,Sat Apr 06 22:36:09 GMT+03:00 2024,Ders,,Mor Salkım,true
+Sat Apr 06 22:46:29 GMT+03:00 2024,Sat Apr 06 23:11:29 GMT+03:00 2024,Ders,,Mantar,true
+Sun Apr 07 09:30:21 GMT+03:00 2024,Sun Apr 07 10:30:21 GMT+03:00 2024,Ayar Kaldırıldı,,Mor Salkım,true
+Sun Apr 07 11:34:58 GMT+03:00 2024,Sun Apr 07 11:59:58 GMT+03:00 2024,Ders,,Kamelya,true
+Sun Apr 07 12:01:15 GMT+03:00 2024,Sun Apr 07 12:26:15 GMT+03:00 2024,Ders,,Balkabağı,true
+Sun Apr 07 12:47:09 GMT+03:00 2024,Sun Apr 07 13:12:09 GMT+03:00 2024,Ders,,Altın Trompet Ağacı,true
+Sun Apr 07 13:15:18 GMT+03:00 2024,Sun Apr 07 13:40:18 GMT+03:00 2024,Ders,,Yıldız Mercan,true
+Sun Apr 07 14:05:28 GMT+03:00 2024,Sun Apr 07 14:30:28 GMT+03:00 2024,Ders,,Altın Trompet Ağacı,true
+Sun Apr 07 15:04:12 GMT+03:00 2024,Sun Apr 07 15:29:12 GMT+03:00 2024,Ders,,Kamelya,true
+Sun Apr 07 15:43:52 GMT+03:00 2024,Sun Apr 07 16:08:52 GMT+03:00 2024,Ders,,Balkabağı,true
+Tue Apr 09 15:55:59 GMT+03:00 2024,Tue Apr 09 16:20:59 GMT+03:00 2024,Ders,,Balkabağı,true
+Wed Apr 10 10:09:40 GMT+03:00 2024,Wed Apr 10 11:09:40 GMT+03:00 2024,Ayar Kaldırıldı,,Altın Trompet Ağacı,true
+Wed Apr 10 12:13:13 GMT+03:00 2024,Wed Apr 10 12:38:13 GMT+03:00 2024,Ders,,Kamelya,true
+Wed Apr 10 12:39:05 GMT+03:00 2024,Wed Apr 10 13:04:05 GMT+03:00 2024,Ders,,Altın Trompet Ağacı,true
+Wed Apr 10 13:05:12 GMT+03:00 2024,Wed Apr 10 13:31:22 GMT+03:00 2024,Ders,,Mor Salkım,true
+Wed Apr 10 13:37:11 GMT+03:00 2024,Wed Apr 10 14:02:11 GMT+03:00 2024,Ders,,Balkabağı,true
+Wed Apr 10 14:03:34 GMT+03:00 2024,Wed Apr 10 14:28:34 GMT+03:00 2024,Ders,,Mantar,true
+Thu Apr 11 11:13:21 GMT+03:00 2024,Thu Apr 11 12:13:21 GMT+03:00 2024,Ayar Kaldırıldı,,Mor Salkım,true
+Thu Apr 11 15:32:56 GMT+03:00 2024,Thu Apr 11 15:57:56 GMT+03:00 2024,Ders,,Balkabağı,true
+Thu Apr 11 16:42:50 GMT+03:00 2024,Thu Apr 11 17:12:50 GMT+03:00 2024,yemek,,Kamelya,true
+Thu Apr 11 17:27:26 GMT+03:00 2024,Thu Apr 11 17:52:26 GMT+03:00 2024,Ders,,Altın Trompet Ağacı,true
+Thu Apr 11 17:54:07 GMT+03:00 2024,Thu Apr 11 18:19:07 GMT+03:00 2024,Ders,,Mantar,true
+Thu Apr 11 18:25:41 GMT+03:00 2024,Thu Apr 11 18:50:41 GMT+03:00 2024,Ders,,Mor Salkım,true
+Thu Apr 11 19:04:24 GMT+03:00 2024,Thu Apr 11 19:19:24 GMT+03:00 2024,Dinlenme,,Sedir Ağacı,true
+Thu Apr 11 19:56:55 GMT+03:00 2024,Thu Apr 11 20:21:55 GMT+03:00 2024,Ders,,Balkabağı,true
+Thu Apr 11 20:27:54 GMT+03:00 2024,Thu Apr 11 20:52:54 GMT+03:00 2024,Ders,,Altın Trompet Ağacı,true
+Thu Apr 11 21:02:08 GMT+03:00 2024,Thu Apr 11 21:27:08 GMT+03:00 2024,Ders,,Altın Trompet Ağacı,true
+Fri Apr 12 10:40:09 GMT+03:00 2024,Fri Apr 12 11:40:09 GMT+03:00 2024,Ayar Kaldırıldı,,Altın Trompet Ağacı,true
+Sat Apr 13 11:50:35 GMT+03:00 2024,Sat Apr 13 12:50:35 GMT+03:00 2024,Ayar Kaldırıldı,,Altın Trompet Ağacı,true
+Sun Apr 14 10:49:32 GMT+03:00 2024,Sun Apr 14 11:49:32 GMT+03:00 2024,Ayar Kaldırıldı,,Altın Trompet Ağacı,true
+Tue Apr 16 14:03:44 GMT+03:00 2024,Tue Apr 16 16:03:44 GMT+03:00 2024,Spor,,Mor Salkım,true
+Thu Apr 18 16:52:26 GMT+03:00 2024,Thu Apr 18 18:52:26 GMT+03:00 2024,Spor,,Altın Trompet Ağacı,true
+Fri Apr 19 14:13:12 GMT+03:00 2024,Fri Apr 19 16:13:12 GMT+03:00 2024,Spor,,Kamelya,true
+Mon Apr 22 18:46:39 GMT+03:00 2024,Mon Apr 22 20:46:39 GMT+03:00 2024,Spor,,Kamelya,true
+Thu Apr 25 19:47:05 GMT+03:00 2024,Thu Apr 25 21:47:05 GMT+03:00 2024,Spor,,Kamelya,true
+Thu Apr 25 23:01:14 GMT+03:00 2024,Fri Apr 26 00:06:14 GMT+03:00 2024,Dinlenme,,Altın Trompet Ağacı,true
+Fri Apr 26 17:34:48 GMT+03:00 2024,Fri Apr 26 19:34:48 GMT+03:00 2024,Spor,,Erik Çiçeği,true
+Mon Apr 29 18:16:46 GMT+03:00 2024,Mon Apr 29 20:16:46 GMT+03:00 2024,Spor,,Erik Çiçeği,true
+Sat Jun 08 07:05:57 GMT+03:00 2024,Sat Jun 08 09:05:57 GMT+03:00 2024,Ders,,Dilek Ağacı,true
+Sat Jun 08 09:07:43 GMT+03:00 2024,Sat Jun 08 09:27:43 GMT+03:00 2024,Dinlenme,,Kamelya,true
+Sat Jun 08 09:33:00 GMT+03:00 2024,Sat Jun 08 09:59:39 GMT+03:00 2024,Ders,,Erik Çiçeği,true
+Sat Jun 08 12:56:14 GMT+03:00 2024,Sat Jun 08 13:22:56 GMT+03:00 2024,Ders,,Erik Çiçeği,true
+Sat Jun 08 13:31:02 GMT+03:00 2024,Sat Jun 08 13:58:05 GMT+03:00 2024,Ders,,Altın Trompet Ağacı,true
+Sat Jun 08 14:08:32 GMT+03:00 2024,Sat Jun 08 14:33:32 GMT+03:00 2024,Ders,,Dilek Ağacı,true
+Sat Jun 08 15:25:05 GMT+03:00 2024,Sat Jun 08 15:50:05 GMT+03:00 2024,Ders,,Balkabağı,true
+Fri Nov 15 13:17:36 GMT+03:00 2024,Fri Nov 15 14:07:36 GMT+03:00 2024,Ders,,Dilek Ağacı,true
+Fri Nov 22 14:50:10 GMT+03:00 2024,Fri Nov 22 16:50:10 GMT+03:00 2024,Spor,,Erik Çiçeği,true
+Sun Dec 15 14:55:37 GMT+03:00 2024,Sun Dec 15 15:22:59 GMT+03:00 2024,Ders,,Deve Tabanı,true
+Sun Dec 15 15:40:21 GMT+03:00 2024,Sun Dec 15 16:05:21 GMT+03:00 2024,Ders,,Dilek Ağacı,true
+Thu Jan 02 17:52:39 GMT+03:00 2025,Thu Jan 02 18:17:39 GMT+03:00 2025,Ders,,Dilek Ağacı,true
+Thu Jan 02 18:36:20 GMT+03:00 2025,Thu Jan 02 19:01:20 GMT+03:00 2025,Ders,,Dilek Ağacı,true
+Thu Jan 02 19:08:43 GMT+03:00 2025,Thu Jan 02 19:33:43 GMT+03:00 2025,Ders,,Erik Çiçeği,true
+Thu Jan 02 20:45:45 GMT+03:00 2025,Thu Jan 02 21:10:45 GMT+03:00 2025,Ders,,Altın Trompet Ağacı,true
+Thu Jan 02 21:25:23 GMT+03:00 2025,Thu Jan 02 21:50:23 GMT+03:00 2025,Ders,,Guguklu Saat,true
+Thu Jan 02 22:00:09 GMT+03:00 2025,Thu Jan 02 22:25:09 GMT+03:00 2025,Ders,,Mor Salkım,true
+Thu Jan 02 22:55:37 GMT+03:00 2025,Thu Jan 02 23:20:37 GMT+03:00 2025,Ders,,Kamelya,true
+Thu Jan 02 23:35:23 GMT+03:00 2025,Fri Jan 03 00:00:23 GMT+03:00 2025,Ders,,Altın Trompet Ağacı,true
+Fri Jan 03 11:37:52 GMT+03:00 2025,Fri Jan 03 12:37:52 GMT+03:00 2025,Ayar Kaldırıldı,,Erik Çiçeği,true
+Fri Jan 03 14:51:43 GMT+03:00 2025,Fri Jan 03 16:51:43 GMT+03:00 2025,Spor,,Altın Trompet Ağacı,true
+Sat Jan 11 14:24:10 GMT+03:00 2025,Sat Jan 11 16:24:10 GMT+03:00 2025,Spor,,Erik Çiçeği,true
+Wed Feb 26 13:52:08 GMT+03:00 2025,Wed Feb 26 15:52:08 GMT+03:00 2025,Spor,,Erik Çiçeği,true
+Fri Feb 28 14:46:53 GMT+03:00 2025,Fri Feb 28 16:46:53 GMT+03:00 2025,Spor,,Erik Çiçeği,true
+Mon Mar 10 15:47:57 GMT+03:00 2025,Mon Mar 10 17:47:57 GMT+03:00 2025,Spor,,Altın Trompet Ağacı,true
+Mon Mar 10 18:23:33 GMT+03:00 2025,Mon Mar 10 19:23:33 GMT+03:00 2025,yemek,,Mor Salkım,true
+Tue Mar 11 15:21:09 GMT+03:00 2025,Tue Mar 11 17:21:09 GMT+03:00 2025,Spor,,Dilek Ağacı,true
+Tue Mar 11 17:35:30 GMT+03:00 2025,Tue Mar 11 18:35:30 GMT+03:00 2025,yemek,,Deve Tabanı,true
+Wed Mar 12 14:31:04 GMT+03:00 2025,Wed Mar 12 16:31:04 GMT+03:00 2025,Spor,,Erik Çiçeği,true
+Fri Mar 14 14:24:25 GMT+03:00 2025,Fri Mar 14 16:24:25 GMT+03:00 2025,Spor,,Erik Çiçeği,true
+Tue Mar 18 17:51:21 GMT+03:00 2025,Tue Mar 18 19:51:21 GMT+03:00 2025,Spor,,Dilek Ağacı,true
+Wed Mar 19 15:14:04 GMT+03:00 2025,Wed Mar 19 17:14:04 GMT+03:00 2025,Spor,,Altın Trompet Ağacı,true
+Thu Mar 20 15:17:18 GMT+03:00 2025,Thu Mar 20 17:17:18 GMT+03:00 2025,Spor,,Mor Salkım,true
+Fri Mar 21 14:31:03 GMT+03:00 2025,Fri Mar 21 16:31:03 GMT+03:00 2025,Spor,,Erik Çiçeği,true
+Sat Mar 22 14:53:12 GMT+03:00 2025,Sat Mar 22 16:53:12 GMT+03:00 2025,Spor,,Altın Trompet Ağacı,true
+Sun Mar 23 13:56:06 GMT+03:00 2025,Sun Mar 23 14:21:06 GMT+03:00 2025,Ders,,Akçaağaç,true
+Sun Mar 23 14:28:31 GMT+03:00 2025,Sun Mar 23 14:53:31 GMT+03:00 2025,Ders,,Akçaağaç,true
+Sun Mar 23 15:00:07 GMT+03:00 2025,Sun Mar 23 15:25:07 GMT+03:00 2025,Ders,,Akçaağaç,true
+Sun Mar 23 15:35:07 GMT+03:00 2025,Sun Mar 23 16:00:07 GMT+03:00 2025,Ders,,Akçaağaç,true
+Sun Mar 23 17:57:34 GMT+03:00 2025,Sun Mar 23 18:22:34 GMT+03:00 2025,Ders,,Erik Çiçeği,true
+Sun Mar 23 18:32:03 GMT+03:00 2025,Sun Mar 23 18:57:03 GMT+03:00 2025,Ders,,Erik Çiçeği,true
+Sun Mar 23 20:45:08 GMT+03:00 2025,Sun Mar 23 21:10:08 GMT+03:00 2025,Ders,,Mor Salkım,true
+Sun Mar 23 21:21:49 GMT+03:00 2025,Sun Mar 23 21:46:49 GMT+03:00 2025,Ders,,Mor Salkım,true
+Sun Mar 23 21:55:48 GMT+03:00 2025,Sun Mar 23 22:20:48 GMT+03:00 2025,Ders,,Mor Salkım,true
+Sun Mar 23 23:05:28 GMT+03:00 2025,Sun Mar 23 23:30:28 GMT+03:00 2025,Ders,,Dilek Ağacı,true
+Mon Mar 24 17:39:05 GMT+03:00 2025,Mon Mar 24 19:39:05 GMT+03:00 2025,Spor,,Erik Çiçeği,true
+Tue Mar 25 14:36:04 GMT+03:00 2025,Tue Mar 25 16:36:04 GMT+03:00 2025,Spor,,Akçaağaç,true
+Wed Mar 26 15:13:52 GMT+03:00 2025,Wed Mar 26 17:13:52 GMT+03:00 2025,Spor,,Akçaağaç,true
+Thu Mar 27 15:46:07 GMT+03:00 2025,Thu Mar 27 17:46:07 GMT+03:00 2025,Spor,,Dilek Ağacı,true
+Fri Mar 28 15:05:10 GMT+03:00 2025,Fri Mar 28 17:05:10 GMT+03:00 2025,Spor,,Altın Trompet Ağacı,true
+Fri Mar 28 19:04:56 GMT+03:00 2025,Fri Mar 28 19:29:56 GMT+03:00 2025,Ders,,Guguklu Saat,true
+Fri Mar 28 20:07:06 GMT+03:00 2025,Fri Mar 28 20:32:06 GMT+03:00 2025,Ders,,Lavanta,true
+Fri Mar 28 21:03:11 GMT+03:00 2025,Fri Mar 28 21:28:11 GMT+03:00 2025,Ders,,Lavanta,true
+Fri Mar 28 22:08:14 GMT+03:00 2025,Fri Mar 28 22:33:14 GMT+03:00 2025,Ders,,Lavanta,true
+Wed Apr 02 14:09:36 GMT+03:00 2025,Wed Apr 02 16:09:36 GMT+03:00 2025,Spor,,Akçaağaç,true
+Thu Apr 03 14:21:59 GMT+03:00 2025,Thu Apr 03 16:21:59 GMT+03:00 2025,Spor,,Altın Trompet Ağacı,true
+Fri Apr 04 14:59:00 GMT+03:00 2025,Fri Apr 04 16:59:00 GMT+03:00 2025,Spor,,Mor Salkım,true
+Sat Apr 05 14:36:18 GMT+03:00 2025,Sat Apr 05 16:36:18 GMT+03:00 2025,Spor,,Mor Salkım,true
+Wed Apr 16 15:27:33 GMT+03:00 2025,Wed Apr 16 17:27:33 GMT+03:00 2025,Spor,,Erik Çiçeği,true
+Thu Apr 17 17:18:59 GMT+03:00 2025,Thu Apr 17 18:18:59 GMT+03:00 2025,Spor,,Erik Çiçeği,true
+Fri Apr 18 15:05:40 GMT+03:00 2025,Fri Apr 18 17:05:40 GMT+03:00 2025,Spor,,Mor Salkım,true
+Sat Apr 19 15:49:49 GMT+03:00 2025,Sat Apr 19 17:49:49 GMT+03:00 2025,Spor,,Akçaağaç,true
+Mon Apr 21 16:41:22 GMT+03:00 2025,Mon Apr 21 18:41:22 GMT+03:00 2025,Spor,,Dilek Ağacı,true
+Tue Apr 22 17:21:08 GMT+03:00 2025,Tue Apr 22 19:21:08 GMT+03:00 2025,Spor,,Altın Trompet Ağacı,true
+Thu Apr 24 17:44:28 GMT+03:00 2025,Thu Apr 24 19:44:28 GMT+03:00 2025,Spor,,Mor Salkım,true
+Thu Apr 24 21:03:53 GMT+03:00 2025,Thu Apr 24 21:28:53 GMT+03:00 2025,Ders,,Yeşil Küre,true
+Thu Apr 24 21:30:44 GMT+03:00 2025,Thu Apr 24 21:55:44 GMT+03:00 2025,Ders,,Yeşil Küre,true
+Thu Apr 24 22:14:54 GMT+03:00 2025,Thu Apr 24 22:39:54 GMT+03:00 2025,Ders,,Guguklu Saat,true
+Fri Apr 25 14:32:10 GMT+03:00 2025,Fri Apr 25 16:32:10 GMT+03:00 2025,Spor,,Altın Trompet Ağacı,true
+Fri Apr 25 20:23:08 GMT+03:00 2025,Fri Apr 25 20:48:08 GMT+03:00 2025,Ders,,Akçaağaç,true
+Fri Apr 25 21:07:11 GMT+03:00 2025,Fri Apr 25 21:32:11 GMT+03:00 2025,Ders,,Erik Çiçeği,true
+Fri Apr 25 22:13:05 GMT+03:00 2025,Fri Apr 25 22:38:05 GMT+03:00 2025,Ders,,Erik Çiçeği,true
+Sat Apr 26 00:31:37 GMT+03:00 2025,Sat Apr 26 00:56:37 GMT+03:00 2025,Ders,,Erik Çiçeği,true
+Sat Apr 26 01:04:36 GMT+03:00 2025,Sat Apr 26 01:24:36 GMT+03:00 2025,Kitap,,Erik Çiçeği,true
+Sun Apr 27 20:18:11 GMT+03:00 2025,Sun Apr 27 20:43:11 GMT+03:00 2025,Ders,,Mabet Ağacı,true
+Sun Apr 27 20:46:07 GMT+03:00 2025,Sun Apr 27 21:11:07 GMT+03:00 2025,Ders,,Mabet Ağacı,true
+Sun Apr 27 21:22:23 GMT+03:00 2025,Sun Apr 27 21:47:23 GMT+03:00 2025,Ders,,Mabet Ağacı,true
+Sun Apr 27 22:22:58 GMT+03:00 2025,Sun Apr 27 22:47:58 GMT+03:00 2025,Ders,,Akçaağaç,true
+Mon Apr 28 14:20:16 GMT+03:00 2025,Mon Apr 28 16:20:16 GMT+03:00 2025,Spor,,Akçaağaç,true
+Tue Apr 29 18:34:30 GMT+03:00 2025,Tue Apr 29 20:34:30 GMT+03:00 2025,Spor,,Akçaağaç,true
+Wed Apr 30 15:41:42 GMT+03:00 2025,Wed Apr 30 17:41:42 GMT+03:00 2025,Spor,,Dilek Ağacı,true
+Thu May 01 14:10:06 GMT+03:00 2025,Thu May 01 16:10:06 GMT+03:00 2025,Spor,,Akçaağaç,true
+Fri May 02 15:09:34 GMT+03:00 2025,Fri May 02 17:09:34 GMT+03:00 2025,Spor,,Mabet Ağacı,true
+Sat May 03 15:01:19 GMT+03:00 2025,Sat May 03 17:01:19 GMT+03:00 2025,Spor,,Erik Çiçeği,true
+Mon May 05 14:48:19 GMT+03:00 2025,Mon May 05 16:48:19 GMT+03:00 2025,Spor,,Mor Salkım,true
+Mon May 05 20:21:59 GMT+03:00 2025,Mon May 05 21:03:08 GMT+03:00 2025,oyun,,Lavanta,true
+Tue May 06 18:03:55 GMT+03:00 2025,Tue May 06 20:03:55 GMT+03:00 2025,Spor,,Yıldızlı Ağaç,true
+Tue May 06 22:29:13 GMT+03:00 2025,Tue May 06 22:54:13 GMT+03:00 2025,Ders,,Yaban Mersinli Pasta,true
+Tue May 06 23:01:34 GMT+03:00 2025,Tue May 06 23:26:34 GMT+03:00 2025,Ders,,Limonlu Pasta,true
+Wed May 07 17:32:55 GMT+03:00 2025,Wed May 07 19:32:55 GMT+03:00 2025,Spor,,Yıldız Çiçeği,true
+Wed May 07 21:25:05 GMT+03:00 2025,Wed May 07 21:50:05 GMT+03:00 2025,Ders,,Aslanağzı,true
+Wed May 07 22:01:43 GMT+03:00 2025,Wed May 07 22:26:43 GMT+03:00 2025,Ders,,Nilüfer,true
+Wed May 07 22:32:26 GMT+03:00 2025,Wed May 07 22:57:26 GMT+03:00 2025,Ders,,Dünya Günü Ağacı,true
+Thu May 08 00:36:44 GMT+03:00 2025,Thu May 08 01:01:44 GMT+03:00 2025,Kitap,,Tiramisu,true
+Thu May 08 15:12:16 GMT+03:00 2025,Thu May 08 17:12:16 GMT+03:00 2025,Spor,,Dans Eden Orkide Hanım,true
+Thu May 08 20:44:30 GMT+03:00 2025,Thu May 08 21:09:30 GMT+03:00 2025,Ders,,Ayı Pençesi Otu,true
+Thu May 08 21:15:09 GMT+03:00 2025,Thu May 08 21:40:09 GMT+03:00 2025,Ders,,Sümbül,true
+Fri May 09 14:42:14 GMT+03:00 2025,Fri May 09 16:42:14 GMT+03:00 2025,Spor,,Jakaranda,true
+Sat May 10 15:07:46 GMT+03:00 2025,Sat May 10 17:07:46 GMT+03:00 2025,Spor,,7. Yıldönümü Pasta Ağacı,true
+Mon May 12 15:31:19 GMT+03:00 2025,Mon May 12 17:31:19 GMT+03:00 2025,Spor,,Zambak Çiçeği,true
+Tue May 13 14:19:45 GMT+03:00 2025,Tue May 13 16:19:45 GMT+03:00 2025,Spor,,Siklamen,true
+Tue May 13 23:15:05 GMT+03:00 2025,Wed May 14 01:15:05 GMT+03:00 2025,Ders,,Şeker Ağacı,true
+Wed May 14 15:52:22 GMT+03:00 2025,Wed May 14 17:52:22 GMT+03:00 2025,Spor,,Erik Çiçeği,true
+Wed May 14 21:08:33 GMT+03:00 2025,Wed May 14 23:08:33 GMT+03:00 2025,Ders,,Guguklu Saat,true
+Thu May 15 18:51:01 GMT+03:00 2025,Thu May 15 20:51:01 GMT+03:00 2025,Spor,,Luminie,true
+Fri May 16 15:52:16 GMT+03:00 2025,Fri May 16 17:52:16 GMT+03:00 2025,Spor,,Sardunya perisi,true
+Tue May 20 19:18:27 GMT+03:00 2025,Tue May 20 21:18:27 GMT+03:00 2025,Spor,,Dünya Günü Ağacı,true
+Mon Jun 02 19:39:34 GMT+03:00 2025,Mon Jun 02 21:39:34 GMT+03:00 2025,Ders,,Yaban Mersinli Pasta,true
+Mon Jun 02 23:06:30 GMT+03:00 2025,Tue Jun 03 01:06:30 GMT+03:00 2025,Ders,,Mor Salkım,true
+Tue Jun 03 14:56:50 GMT+03:00 2025,Tue Jun 03 16:56:50 GMT+03:00 2025,Spor,,Mor Salkım,true
+Tue Jun 03 23:04:33 GMT+03:00 2025,Wed Jun 04 01:04:33 GMT+03:00 2025,Ders,,Gök Ağacı,true
+Wed Jun 04 14:53:25 GMT+03:00 2025,Wed Jun 04 16:53:25 GMT+03:00 2025,Spor,,Gök Ağacı,true
+Thu Jun 05 15:15:47 GMT+03:00 2025,Thu Jun 05 17:15:47 GMT+03:00 2025,Spor,,Jakaranda,true
+Fri Jun 06 12:47:05 GMT+03:00 2025,Fri Jun 06 14:47:05 GMT+03:00 2025,Ders,,Sümbül,true
+Fri Jun 06 15:01:46 GMT+03:00 2025,Fri Jun 06 17:01:46 GMT+03:00 2025,Ders,,Yıldız Mercan,true
+Fri Jun 06 19:11:49 GMT+03:00 2025,Fri Jun 06 21:11:49 GMT+03:00 2025,Ders,,Tiramisu,true
+Sat Jun 07 15:15:18 GMT+03:00 2025,Sat Jun 07 17:15:18 GMT+03:00 2025,Spor,,Akçaağaç,true
+Mon Jun 09 14:51:40 GMT+03:00 2025,Mon Jun 09 16:51:40 GMT+03:00 2025,Spor,,Akçaağaç,true
+Mon Jun 09 14:51:42 GMT+03:00 2025,Mon Jun 09 16:51:42 GMT+03:00 2025,Spor,,Akçaağaç,true
+Tue Jun 10 14:36:56 GMT+03:00 2025,Tue Jun 10 16:36:56 GMT+03:00 2025,Spor,,Jakaranda,true
+Fri Jul 04 14:47:14 GMT+03:00 2025,Fri Jul 04 16:47:14 GMT+03:00 2025,Spor,,Erik Çiçeği,true
+Thu Jul 10 15:27:21 GMT+03:00 2025,Thu Jul 10 17:27:21 GMT+03:00 2025,Spor,,Jakaranda,true
+Tue Oct 07 14:51:55 GMT+03:00 2025,Tue Oct 07 16:21:55 GMT+03:00 2025,Spor,,Çikolatalı Çilekli Pasta,true
+Wed Oct 08 18:47:08 GMT+03:00 2025,Wed Oct 08 20:47:08 GMT+03:00 2025,Spor,,Gök Ağacı,true
+Thu Oct 09 15:05:32 GMT+03:00 2025,Thu Oct 09 17:05:32 GMT+03:00 2025,Spor,,Karahindiba,true
+Tue Oct 28 16:59:28 GMT+03:00 2025,Tue Oct 28 18:59:28 GMT+03:00 2025,Spor,,Korkuluk,true
+Wed Oct 29 15:20:52 GMT+03:00 2025,Wed Oct 29 17:20:52 GMT+03:00 2025,Spor,,Açelya,true
+Thu Oct 30 19:21:17 GMT+03:00 2025,Thu Oct 30 21:21:17 GMT+03:00 2025,Spor,,Mor Meşe Ağacı,true
+Fri Oct 31 17:32:51 GMT+03:00 2025,Fri Oct 31 19:32:51 GMT+03:00 2025,Spor,,Dilek Ağacı,true
+Sat Nov 01 15:42:13 GMT+03:00 2025,Sat Nov 01 17:42:13 GMT+03:00 2025,Spor,,Erik Çiçeği,true
+Mon Nov 03 15:56:06 GMT+03:00 2025,Mon Nov 03 17:56:06 GMT+03:00 2025,Spor,,Dondurma Ağacı,true
+Tue Nov 04 16:27:04 GMT+03:00 2025,Tue Nov 04 18:27:04 GMT+03:00 2025,Spor,,Cennet Kuşu,true
+Fri Nov 07 14:30:24 GMT+03:00 2025,Fri Nov 07 16:30:24 GMT+03:00 2025,Spor,,Alacakaranlık Muhafızı,true
+Sat Nov 08 14:51:12 GMT+03:00 2025,Sat Nov 08 16:51:12 GMT+03:00 2025,Spor,,Alevli Katy,true
+Tue Nov 11 12:27:14 GMT+03:00 2025,Tue Nov 11 14:27:14 GMT+03:00 2025,Spor,,Gök Ağacı,true
+Wed Nov 12 18:30:56 GMT+03:00 2025,Wed Nov 12 20:30:56 GMT+03:00 2025,Spor,,Mabet Ağacı,true
+Thu Nov 13 18:08:05 GMT+03:00 2025,Thu Nov 13 20:08:05 GMT+03:00 2025,Spor,,Kar Tanesi Çalısı,true
+Fri Nov 14 16:33:22 GMT+03:00 2025,Fri Nov 14 18:33:22 GMT+03:00 2025,Spor,,Balon Çiçeği,true
+Sat Nov 15 19:30:11 GMT+03:00 2025,Sat Nov 15 21:30:11 GMT+03:00 2025,Spor,,Sazlık,true
+Mon Nov 17 18:42:19 GMT+03:00 2025,Mon Nov 17 20:42:19 GMT+03:00 2025,Spor,,Alacakaranlık Muhafızı,true
+Tue Nov 18 14:58:28 GMT+03:00 2025,Tue Nov 18 16:58:28 GMT+03:00 2025,Spor,,Erik Çiçeği,true
+Wed Nov 19 18:57:30 GMT+03:00 2025,Wed Nov 19 20:57:30 GMT+03:00 2025,Spor,,Erik Çiçeği,true
+Tue Dec 02 15:05:51 GMT+03:00 2025,Tue Dec 02 17:05:51 GMT+03:00 2025,Spor,,Jakaranda,true
+Wed Dec 03 18:11:54 GMT+03:00 2025,Wed Dec 03 20:11:54 GMT+03:00 2025,Spor,,Kar Tanesi Çalısı,true
+Thu Dec 04 14:06:42 GMT+03:00 2025,Thu Dec 04 16:06:42 GMT+03:00 2025,Spor,,Akçaağaç,true
+Thu Dec 04 18:39:52 GMT+03:00 2025,Thu Dec 04 19:49:19 GMT+03:00 2025,yazılım,,Mor Meşe Ağacı,true
+Thu Dec 04 21:19:53 GMT+03:00 2025,Thu Dec 04 23:19:53 GMT+03:00 2025,yazılım,,Salkım Söğüt,true
+Mon Dec 08 14:31:08 GMT+03:00 2025,Mon Dec 08 16:31:08 GMT+03:00 2025,Spor,,Mabet Ağacı,true
+Mon Dec 08 21:41:59 GMT+03:00 2025,Mon Dec 08 23:14:39 GMT+03:00 2025,yazılım,,Mantar,true
+Tue Dec 09 14:52:52 GMT+03:00 2025,Tue Dec 09 16:52:52 GMT+03:00 2025,Spor,,Dondurma Ağacı,true
+Tue Dec 09 21:41:20 GMT+03:00 2025,Tue Dec 09 22:50:16 GMT+03:00 2025,yazılım,,Mor Salkım,true
+Wed Dec 10 18:29:48 GMT+03:00 2025,Wed Dec 10 20:29:48 GMT+03:00 2025,Spor,,Açelya,true
+Thu Dec 11 14:57:31 GMT+03:00 2025,Thu Dec 11 16:57:31 GMT+03:00 2025,Spor,,Kar Tanesi Çalısı,true
+Fri Dec 12 14:55:38 GMT+03:00 2025,Fri Dec 12 16:55:38 GMT+03:00 2025,Spor,,Dondurma Ağacı,true
+Sat Dec 13 14:58:58 GMT+03:00 2025,Sat Dec 13 16:58:58 GMT+03:00 2025,Spor,,Sazlık,true
+Mon Dec 15 18:32:58 GMT+03:00 2025,Mon Dec 15 20:32:58 GMT+03:00 2025,Spor,,Sardunyalar,true
+Wed Dec 17 18:43:10 GMT+03:00 2025,Wed Dec 17 20:43:10 GMT+03:00 2025,Spor,,Mor Meşe Ağacı,true
+Wed Dec 17 21:43:38 GMT+03:00 2025,Wed Dec 17 23:18:49 GMT+03:00 2025,yazılım,,Gök Ağacı,true
+Thu Dec 18 18:35:25 GMT+03:00 2025,Thu Dec 18 20:35:25 GMT+03:00 2025,Spor,,Kedi kuyruğu söğüdü,true
+Fri Dec 19 15:17:52 GMT+03:00 2025,Fri Dec 19 17:17:52 GMT+03:00 2025,Spor,,Çikolatalı Çilekli Pasta,true
+Mon Dec 29 19:32:48 GMT+03:00 2025,Mon Dec 29 21:32:48 GMT+03:00 2025,Spor,,Kedi kuyruğu söğüdü,true
+Tue Dec 30 16:24:13 GMT+03:00 2025,Tue Dec 30 18:24:13 GMT+03:00 2025,Spor,,Kiraz Çiçeği,true
+Wed Dec 31 16:56:14 GMT+03:00 2025,Wed Dec 31 18:56:14 GMT+03:00 2025,Spor,,Akçaağaç,true
+Tue Jan 06 16:22:00 GMT+03:00 2026,Tue Jan 06 18:22:00 GMT+03:00 2026,Spor,,Gece Ağacı,true
+Tue Jan 06 21:06:18 GMT+03:00 2026,Tue Jan 06 23:00:00 GMT+03:00 2026,yazılım,,Alev Çiçeği,true
+Wed Jan 07 18:18:08 GMT+03:00 2026,Wed Jan 07 20:18:08 GMT+03:00 2026,Spor,,Buz Kristali Çiçeği,true
+Fri Jan 09 17:23:03 GMT+03:00 2026,Fri Jan 09 19:23:03 GMT+03:00 2026,Spor,,Venüs Sinek Kapanı,true
+Mon Feb 09 13:57:39 GMT+03:00 2026,Mon Feb 09 15:57:39 GMT+03:00 2026,Spor,,Su İncisi,true
+Tue Feb 10 14:41:14 GMT+03:00 2026,Tue Feb 10 16:41:14 GMT+03:00 2026,Spor,,Kağıt Huşu,true
+Mon Feb 23 14:22:44 GMT+03:00 2026,Mon Feb 23 16:22:44 GMT+03:00 2026,Spor,,Alev Çiçeği,true
+Tue Feb 24 14:21:05 GMT+03:00 2026,Tue Feb 24 16:21:05 GMT+03:00 2026,Spor,,Tek Boynuzlu At Ağacı,true
+Thu Feb 26 15:45:28 GMT+03:00 2026,Thu Feb 26 17:45:28 GMT+03:00 2026,Spor,,Kiraz Çiçeği,true
+Fri Feb 27 14:11:12 GMT+03:00 2026,Fri Feb 27 16:11:12 GMT+03:00 2026,Spor,,Kağıt Huşu,true
+Fri Feb 27 21:41:40 GMT+03:00 2026,Fri Feb 27 21:53:36 GMT+03:00 2026,yazılım,,Mabet Ağacı,true
+Sat Feb 28 14:21:44 GMT+03:00 2026,Sat Feb 28 16:21:44 GMT+03:00 2026,Spor,,Kedi kuyruğu söğüdü,true
+Mon Mar 02 15:11:23 GMT+03:00 2026,Mon Mar 02 17:11:23 GMT+03:00 2026,Spor,,Çin Bambu Ağacı,true
+Tue Mar 03 15:09:40 GMT+03:00 2026,Tue Mar 03 17:09:40 GMT+03:00 2026,Spor,,Alev Çiçeği,true
+Wed Mar 04 18:51:23 GMT+03:00 2026,Wed Mar 04 20:51:23 GMT+03:00 2026,Spor,,Fener Çiçeği,true
+Thu Mar 05 14:16:39 GMT+03:00 2026,Thu Mar 05 16:16:39 GMT+03:00 2026,Spor,,Kutsal Işık Ağacı,true
+Fri Mar 06 14:57:42 GMT+03:00 2026,Fri Mar 06 16:57:42 GMT+03:00 2026,Spor,,Karaorman Pastası,true
+Sat Mar 07 14:12:25 GMT+03:00 2026,Sat Mar 07 16:12:25 GMT+03:00 2026,Spor,,Erik Çiçeği,true
+Mon Mar 09 14:14:40 GMT+03:00 2026,Mon Mar 09 16:14:40 GMT+03:00 2026,Spor,,Jakaranda,true
+Tue Mar 10 14:32:47 GMT+03:00 2026,Tue Mar 10 16:32:47 GMT+03:00 2026,Spor,,Ardıç,true
+Wed Mar 11 16:11:50 GMT+03:00 2026,Wed Mar 11 18:11:50 GMT+03:00 2026,Spor,,Akçaağaç,true
+Thu Mar 12 15:33:04 GMT+03:00 2026,Thu Mar 12 17:33:04 GMT+03:00 2026,Spor,,Ayçiçeği,true
+Fri Mar 13 14:18:47 GMT+03:00 2026,Fri Mar 13 16:18:47 GMT+03:00 2026,Spor,,Erik Çiçeği,true
+Sat Mar 14 14:53:41 GMT+03:00 2026,Sat Mar 14 16:53:41 GMT+03:00 2026,Spor,,Ayçiçeği,true
+Mon Mar 16 14:15:28 GMT+03:00 2026,Mon Mar 16 16:15:28 GMT+03:00 2026,Spor,,Mor Salkım,true
+Tue Mar 17 14:59:35 GMT+03:00 2026,Tue Mar 17 16:59:35 GMT+03:00 2026,Spor,,Mantar,true
+Wed Mar 18 14:49:05 GMT+03:00 2026,Wed Mar 18 16:49:05 GMT+03:00 2026,Spor,,Mantar,true
+Thu Mar 19 13:54:55 GMT+03:00 2026,Thu Mar 19 15:54:55 GMT+03:00 2026,Spor,,Mor Salkım,true
+Mon Mar 30 16:13:42 GMT+03:00 2026,Mon Mar 30 18:13:55 GMT+03:00 2026,Spor,,Altın Trompet Ağacı,true
+Mon Mar 30 16:13:42 GMT+03:00 2026,Mon Mar 30 18:13:55 GMT+03:00 2026,Spor,,Altın Trompet Ağacı,true
+Tue Mar 31 14:42:43 GMT+03:00 2026,Tue Mar 31 16:42:43 GMT+03:00 2026,Spor,,Sümbül,true
+Wed Apr 01 14:18:35 GMT+03:00 2026,Wed Apr 01 16:18:35 GMT+03:00 2026,Spor,,Mor Salkım,true
+Thu Apr 02 00:38:36 GMT+03:00 2026,Thu Apr 02 00:55:46 GMT+03:00 2026,Kitap,,Para Servet Ağacı,true
+Thu Apr 02 14:46:07 GMT+03:00 2026,Thu Apr 02 16:46:07 GMT+03:00 2026,Spor,,Kırmızı Örümcek Zambağı,true
+Fri Apr 03 14:57:03 GMT+03:00 2026,Fri Apr 03 16:57:03 GMT+03:00 2026,Spor,,Rafflesia,true
+Fri Apr 03 18:57:53 GMT+03:00 2026,Fri Apr 03 19:42:53 GMT+03:00 2026,Dinlenme,,Dondurma Ağacı,true
+Fri Apr 03 18:57:53 GMT+03:00 2026,Fri Apr 03 19:42:53 GMT+03:00 2026,Dinlenme,,Dondurma Ağacı,true
+Fri Apr 03 21:29:57 GMT+03:00 2026,Fri Apr 03 22:50:13 GMT+03:00 2026,Kitap,,Yıldız Yağmuru Ağacı,true
+Sat Apr 04 14:30:24 GMT+03:00 2026,Sat Apr 04 16:30:24 GMT+03:00 2026,Spor,,Beyaz Kalla Zambağı,true
+Mon Apr 06 14:57:17 GMT+03:00 2026,Mon Apr 06 16:57:17 GMT+03:00 2026,Spor,,Yalancı Portakal,true
+Mon Apr 06 18:59:50 GMT+03:00 2026,Mon Apr 06 19:29:50 GMT+03:00 2026,Dinlenme,,Dondurma Ağacı,true
+Mon Apr 06 19:35:14 GMT+03:00 2026,Mon Apr 06 19:50:14 GMT+03:00 2026,Dinlenme,,Rafflesia,true
+Tue Apr 07 18:20:05 GMT+03:00 2026,Tue Apr 07 20:20:05 GMT+03:00 2026,Spor,,Yıldız Yağmuru Ağacı,true
+Thu Apr 09 13:48:57 GMT+03:00 2026,Thu Apr 09 15:48:58 GMT+03:00 2026,Spor,,Bataklık Selvisi,true
+Fri Apr 10 14:18:31 GMT+03:00 2026,Fri Apr 10 16:18:31 GMT+03:00 2026,Spor,,Su İncisi,true
+Fri Apr 17 14:40:38 GMT+03:00 2026,Fri Apr 17 16:40:38 GMT+03:00 2026,Spor,,Ayçiçeği,true
+Sat Apr 18 15:01:44 GMT+03:00 2026,Sat Apr 18 17:01:44 GMT+03:00 2026,Spor,,Yıldız Mercan,true
+Sat Apr 18 21:26:35 GMT+03:00 2026,Sat Apr 18 23:47:23 GMT+03:00 2026,java uygulama,,Gökkuşağı Okaliptüsü,true
+Sun Apr 19 21:14:15 GMT+03:00 2026,Sun Apr 19 23:53:51 GMT+03:00 2026,java uygulama,,Mantar,true
+Sun Apr 19 23:56:01 GMT+03:00 2026,Mon Apr 20 00:45:29 GMT+03:00 2026,java uygulama,,Beyaz Kalla Zambağı,true
+Mon Apr 20 15:00:49 GMT+03:00 2026,Mon Apr 20 17:00:49 GMT+03:00 2026,Spor,,Alev Çiçeği,true
+Mon Apr 20 17:13:20 GMT+03:00 2026,Mon Apr 20 17:58:20 GMT+03:00 2026,Ayar Kaldırıldı,,Bataklık Selvisi,true
+Mon Apr 20 21:24:59 GMT+03:00 2026,Tue Apr 21 00:24:59 GMT+03:00 2026,java uygulama,,Altın Trompet Ağacı,true
+Tue Apr 21 12:17:05 GMT+03:00 2026,Tue Apr 21 15:14:17 GMT+03:00 2026,java uygulama,,Açelya,true
+Tue Apr 21 16:46:06 GMT+03:00 2026,Tue Apr 21 18:46:06 GMT+03:00 2026,Spor,,Dilek Ağacı,true
+Wed Apr 22 15:28:59 GMT+03:00 2026,Wed Apr 22 17:28:59 GMT+03:00 2026,Spor,,Dört Yapraklı Yonca,true
+Thu Apr 23 16:41:38 GMT+03:00 2026,Thu Apr 23 18:41:38 GMT+03:00 2026,Spor,,Açelya,true
+Thu Apr 23 22:15:59 GMT+03:00 2026,Fri Apr 24 00:43:54 GMT+03:00 2026,java uygulama,,Erik Çiçeği,true
+Fri Apr 24 15:00:55 GMT+03:00 2026,Fri Apr 24 17:00:55 GMT+03:00 2026,Spor,,Cadı Mantarı,true
+Fri Apr 24 23:10:26 GMT+03:00 2026,Sat Apr 25 01:35:01 GMT+03:00 2026,java uygulama,,Kırmızı İpek Ağacı,true
+Mon Apr 27 15:42:05 GMT+03:00 2026,Mon Apr 27 18:42:05 GMT+03:00 2026,Spor,,Bataklık Selvisi,true
+Mon Apr 27 22:18:24 GMT+03:00 2026,Tue Apr 28 01:18:24 GMT+03:00 2026,java uygulama,,Ay Ağacı,true
+Tue Apr 28 15:44:31 GMT+03:00 2026,Tue Apr 28 18:44:31 GMT+03:00 2026,Spor,,Mantar,true
+Wed Apr 29 15:49:42 GMT+03:00 2026,Wed Apr 29 18:37:02 GMT+03:00 2026,Spor,,Jakaranda,true
+Thu Apr 30 14:28:08 GMT+03:00 2026,Thu Apr 30 17:28:08 GMT+03:00 2026,Spor,,Jakaranda,true
+Thu Apr 30 20:36:58 GMT+03:00 2026,Thu Apr 30 22:31:06 GMT+03:00 2026,java uygulama,,Lale,true
+Fri May 01 15:29:07 GMT+03:00 2026,Fri May 01 18:29:07 GMT+03:00 2026,Spor,,Bataklık Selvisi,true
+Sat May 02 15:36:13 GMT+03:00 2026,Sat May 02 17:36:13 GMT+03:00 2026,Spor,,Lavanta,true
+Mon May 04 15:31:14 GMT+03:00 2026,Mon May 04 17:31:14 GMT+03:00 2026,Spor,,Alev Çiçeği,true
+Mon May 04 21:45:36 GMT+03:00 2026,Mon May 04 22:23:24 GMT+03:00 2026,Kitap,,Dört Yapraklı Yonca,true
+Tue May 05 16:09:51 GMT+03:00 2026,Tue May 05 19:09:51 GMT+03:00 2026,Spor,,Ay Ağacı,true
+Wed May 06 16:06:28 GMT+03:00 2026,Wed May 06 19:06:28 GMT+03:00 2026,Spor,,Akçaağaç,true
+Thu May 07 15:50:28 GMT+03:00 2026,Thu May 07 18:50:28 GMT+03:00 2026,Spor,,Erik Çiçeği,true
+Fri May 08 15:34:16 GMT+03:00 2026,Fri May 08 18:34:16 GMT+03:00 2026,Spor,,Jakaranda,true
+Sat May 09 15:11:25 GMT+03:00 2026,Sat May 09 18:11:25 GMT+03:00 2026,Spor,,Dört Yapraklı Yonca,true
+Mon May 11 15:08:53 GMT+03:00 2026,Mon May 11 18:08:53 GMT+03:00 2026,Spor,,Mantar,true
+Tue May 12 15:23:26 GMT+03:00 2026,Tue May 12 18:23:26 GMT+03:00 2026,Spor,,Dondurma Ağacı,true
+Tue May 12 20:44:43 GMT+03:00 2026,Tue May 12 23:44:43 GMT+03:00 2026,oyun,,Bambu,true
+Wed May 13 12:44:22 GMT+03:00 2026,Wed May 13 13:35:01 GMT+03:00 2026,Kitap,,Fener Çiçeği,true
+Wed May 13 15:47:09 GMT+03:00 2026,Wed May 13 17:47:09 GMT+03:00 2026,Spor,,Kırmızı Örümcek Zambağı,true
+Thu May 14 09:26:13 GMT+03:00 2026,Thu May 14 09:59:20 GMT+03:00 2026,Kitap,,Gökkuşağı Okaliptüsü,true
+Thu May 14 13:11:10 GMT+03:00 2026,Thu May 14 13:42:57 GMT+03:00 2026,Kitap,,Buz Kristali Çiçeği,true
+Thu May 14 15:23:19 GMT+03:00 2026,Thu May 14 18:23:19 GMT+03:00 2026,Spor,,Akçaağaç,true
+Thu May 14 21:19:08 GMT+03:00 2026,Thu May 14 22:48:49 GMT+03:00 2026,oyun,,Kiraz Çiçeği,true
+Fri May 15 14:04:47 GMT+03:00 2026,Fri May 15 16:52:10 GMT+03:00 2026,Spor,,Guguklu Saat,true
+Sat May 16 12:45:18 GMT+03:00 2026,Sat May 16 13:15:58 GMT+03:00 2026,Kitap,,Karahindiba,true
+Sat May 16 15:47:45 GMT+03:00 2026,Sat May 16 18:47:45 GMT+03:00 2026,Spor,,Mandalina Ağacı,true
+Mon May 18 15:45:02 GMT+03:00 2026,Mon May 18 18:45:02 GMT+03:00 2026,Spor,,Altın Trompet Ağacı,true
+Tue May 19 15:13:22 GMT+03:00 2026,Tue May 19 18:13:22 GMT+03:00 2026,Spor,,Atlas Çiçeği,true
+Wed May 20 15:24:33 GMT+03:00 2026,Wed May 20 18:24:33 GMT+03:00 2026,Spor,,Alev Çiçeği,true
+Thu May 21 16:23:49 GMT+03:00 2026,Thu May 21 19:23:49 GMT+03:00 2026,Spor,,Mandalina Ağacı,true
+Fri May 22 17:12:27 GMT+03:00 2026,Fri May 22 19:57:48 GMT+03:00 2026,Spor,,Bataklık Selvisi,true
+Sat May 23 17:15:28 GMT+03:00 2026,Sat May 23 19:15:28 GMT+03:00 2026,Spor,,Sardunyalar,true
+Mon May 25 13:48:49 GMT+03:00 2026,Mon May 25 16:48:49 GMT+03:00 2026,Spor,,Nilüfer,true
+Mon Jun 01 14:29:18 GMT+03:00 2026,Mon Jun 01 17:29:18 GMT+03:00 2026,Spor,,Lale,true
+Tue Jun 02 14:49:25 GMT+03:00 2026,Tue Jun 02 17:49:25 GMT+03:00 2026,Spor,,Alev Çiçeği,true
+Wed Jun 03 14:03:17 GMT+03:00 2026,Wed Jun 03 16:30:35 GMT+03:00 2026,Spor,,Yaban Mersinli Cupcake,true
+Wed Jun 03 20:13:04 GMT+03:00 2026,Wed Jun 03 21:04:44 GMT+03:00 2026,Ders,,Narenciyeli Makaron,true
+Thu Jun 04 14:57:16 GMT+03:00 2026,Thu Jun 04 17:57:16 GMT+03:00 2026,Spor,,Gökkuşağı Okaliptüsü,true
+Fri Jun 05 15:57:21 GMT+03:00 2026,Fri Jun 05 18:57:21 GMT+03:00 2026,Spor,,Yaban Mersinli Makaron,true
+Sat Jun 06 14:47:22 GMT+03:00 2026,Sat Jun 06 17:47:32 GMT+03:00 2026,Spor,,Bambu,true
+Sat Jun 06 21:21:08 GMT+03:00 2026,Sat Jun 06 22:52:39 GMT+03:00 2026,Ders,,Beyaz Gül,true
+Sun Jun 07 12:01:15 GMT+03:00 2026,Sun Jun 07 13:57:08 GMT+03:00 2026,Ders,,Dört Yapraklı Yonca,true
+Mon Jun 08 16:52:31 GMT+03:00 2026,Mon Jun 08 19:52:31 GMT+03:00 2026,Spor,,Beyaz Gül,true
+Mon Jun 08 22:37:02 GMT+03:00 2026,Mon Jun 08 23:10:19 GMT+03:00 2026,Ders,,Cadı Mantarı,true
+Tue Jun 09 13:39:19 GMT+03:00 2026,Tue Jun 09 16:39:19 GMT+03:00 2026,Spor,,Beyaz Gül,true
+Tue Jun 09 21:00:20 GMT+03:00 2026,Tue Jun 09 21:18:08 GMT+03:00 2026,Ders,,Matchalı Cupcake,true
+Tue Jun 09 22:05:00 GMT+03:00 2026,Tue Jun 09 23:00:21 GMT+03:00 2026,Ders,,Matchalı Cupcake,true
+Mon Jun 15 16:35:43 GMT+03:00 2026,Mon Jun 15 19:35:43 GMT+03:00 2026,Spor,,Karahindiba,true
+Thu Jun 18 19:24:13 GMT+03:00 2026,Thu Jun 18 21:31:40 GMT+03:00 2026,Spor,,Alev Çiçeği,true
+Fri Jun 19 08:06:45 GMT+03:00 2026,Fri Jun 19 09:18:39 GMT+03:00 2026,Ders,,Kahveli Makaron,true
+Fri Jun 19 11:48:16 GMT+03:00 2026,Fri Jun 19 13:07:19 GMT+03:00 2026,Ders,,Dans Eden Orkide Hanım,true
+Fri Jun 19 15:49:40 GMT+03:00 2026,Fri Jun 19 18:49:40 GMT+03:00 2026,Spor,,Matchalı Cupcake,true
+Fri Jun 19 21:25:08 GMT+03:00 2026,Fri Jun 19 22:39:37 GMT+03:00 2026,Ders,,Erik Çiçeği,true
+Fri Jun 19 23:06:30 GMT+03:00 2026,Fri Jun 19 23:22:10 GMT+03:00 2026,Ders,,Erik Çiçeği,true
+Sat Jun 20 08:35:25 GMT+03:00 2026,Sat Jun 20 09:23:57 GMT+03:00 2026,Ders,,Cadı Mantarı,true
+Sat Jun 20 14:59:48 GMT+03:00 2026,Sat Jun 20 17:59:48 GMT+03:00 2026,Spor,,Matchalı Cupcake,true
+Sat Jun 20 21:28:16 GMT+03:00 2026,Sat Jun 20 23:02:07 GMT+03:00 2026,Ders,,Ayçiçeği,true
+Sun Jun 21 12:26:58 GMT+03:00 2026,Sun Jun 21 14:46:00 GMT+03:00 2026,Ders,,Beyaz Gül,true
+Sun Jun 21 17:44:40 GMT+03:00 2026,Sun Jun 21 19:26:29 GMT+03:00 2026,Ders,,Bataklık Selvisi,true
+Sat Jun 27 15:04:53 GMT+03:00 2026,Sat Jun 27 18:00:37 GMT+03:00 2026,Spor,,Altın Trompet Ağacı,true
+Sun Jun 28 14:14:50 GMT+03:00 2026,Sun Jun 28 14:51:00 GMT+03:00 2026,Ders,,Yıldız Mercan,true
+Sun Jun 28 16:24:29 GMT+03:00 2026,Sun Jun 28 18:16:09 GMT+03:00 2026,Ders,,Hurma Ağacı,true
+Sun Jun 28 21:44:12 GMT+03:00 2026,Mon Jun 29 00:33:57 GMT+03:00 2026,Ders,,Hurma Ağacı,true
+Mon Jun 29 01:18:15 GMT+03:00 2026,Mon Jun 29 01:48:38 GMT+03:00 2026,Ders,,Kraliyet Poincianası,true
+Mon Jun 29 17:05:53 GMT+03:00 2026,Mon Jun 29 20:05:53 GMT+03:00 2026,Spor,,Kraliyet Poincianası,true
+Tue Jun 30 12:38:05 GMT+03:00 2026,Tue Jun 30 14:56:15 GMT+03:00 2026,Spor,,Jakaranda,true
+Wed Jul 01 14:48:23 GMT+03:00 2026,Wed Jul 01 17:48:23 GMT+03:00 2026,Spor,,Kraliyet Poincianası,true
+Thu Jul 02 11:25:19 GMT+03:00 2026,Thu Jul 02 11:48:01 GMT+03:00 2026,Kitap,,Ayçiçeği,true
+Thu Jul 02 14:17:01 GMT+03:00 2026,Thu Jul 02 17:17:01 GMT+03:00 2026,Spor,,Ayçiçeği,true
+Fri Jul 17 14:49:47 GMT+03:00 2026,Fri Jul 17 17:11:08 GMT+03:00 2026,Spor,,Rafflesia,true
+Fri Jul 17 19:11:09 GMT+03:00 2026,Fri Jul 17 20:38:06 GMT+03:00 2026,Hayvan Bakımı,,Mabet Ağacı,true
+Fri Jul 17 22:17:04 GMT+03:00 2026,Fri Jul 17 22:42:19 GMT+03:00 2026,yazılım,,Mabet Ağacı,true
+Sat Jul 18 08:36:00 GMT+03:00 2026,Sat Jul 18 10:00:33 GMT+03:00 2026,Hayvan Bakımı,,Kraliyet Poincianası,true
+Sat Jul 18 10:08:22 GMT+03:00 2026,Sat Jul 18 11:08:22 GMT+03:00 2026,Ara iş,,Mabet Ağacı,true
+Sat Jul 18 16:16:23 GMT+03:00 2026,Sat Jul 18 18:16:23 GMT+03:00 2026,Spor,,Mabet Ağacı,true
+Sat Jul 18 19:08:57 GMT+03:00 2026,Sat Jul 18 21:37:47 GMT+03:00 2026,Hayvan Bakımı,,Jakaranda,true
+Sat Jul 18 22:09:31 GMT+03:00 2026,Sat Jul 18 23:09:54 GMT+03:00 2026,Ara iş,,Erik Çiçeği,true
+Sun Jul 19 07:30:29 GMT+03:00 2026,Sun Jul 19 09:04:21 GMT+03:00 2026,Hayvan Bakımı,,Erik Çiçeği,true
+Sun Jul 19 13:09:01 GMT+03:00 2026,Sun Jul 19 14:05:20 GMT+03:00 2026,yazılım,,Kiraz Çiçeği,true
+Sun Jul 19 14:43:57 GMT+03:00 2026,Sun Jul 19 16:13:11 GMT+03:00 2026,Ara iş,,Kiraz Çiçeği,true
+Sun Jul 19 16:18:59 GMT+03:00 2026,Sun Jul 19 16:47:41 GMT+03:00 2026,yazılım,,Kiraz Çiçeği,true
+Sun Jul 19 18:31:23 GMT+03:00 2026,Sun Jul 19 20:23:44 GMT+03:00 2026,Hayvan Bakımı,,Hurma Ağacı,true
+Mon Jul 20 07:26:17 GMT+03:00 2026,Mon Jul 20 08:38:44 GMT+03:00 2026,Hayvan Bakımı,,Hurma Ağacı,true
+Mon Jul 20 12:48:18 GMT+03:00 2026,Mon Jul 20 14:01:06 GMT+03:00 2026,yazılım,,Yıldız Mercan,true
+Mon Jul 20 15:56:32 GMT+03:00 2026,Mon Jul 20 17:40:20 GMT+03:00 2026,Spor,,Beyaz Gül,true
+Mon Jul 20 19:05:05 GMT+03:00 2026,Mon Jul 20 20:43:04 GMT+03:00 2026,Hayvan Bakımı,,Çilekli Cupcake,true
+Tue Jul 21 07:17:35 GMT+03:00 2026,Tue Jul 21 08:32:55 GMT+03:00 2026,Hayvan Bakımı,,Dört Yapraklı Yonca,true
+Tue Jul 21 08:33:09 GMT+03:00 2026,Tue Jul 21 11:09:23 GMT+03:00 2026,Ara iş,,Mandalina Ağacı,true
+Tue Jul 21 11:32:42 GMT+03:00 2026,Tue Jul 21 14:32:42 GMT+03:00 2026,Ara iş,,Mandalina Ağacı,true
+Tue Jul 21 15:03:19 GMT+03:00 2026,Tue Jul 21 16:07:34 GMT+03:00 2026,Ara iş,,Mandalina Ağacı,true
+Tue Jul 21 18:29:28 GMT+03:00 2026,Tue Jul 21 20:20:22 GMT+03:00 2026,Hayvan Bakımı,,Damla Çikolatalı Cupcake,true
+Tue Jul 21 20:20:30 GMT+03:00 2026,Tue Jul 21 20:38:53 GMT+03:00 2026,Ara iş,,Limonlu Cupcake,true
+Wed Jul 22 07:11:16 GMT+03:00 2026,Wed Jul 22 08:24:56 GMT+03:00 2026,Hayvan Bakımı,,Dört Yapraklı Yonca,true
+Wed Jul 22 10:14:39 GMT+03:00 2026,Wed Jul 22 13:05:30 GMT+03:00 2026,Ara iş,,Bataklık Selvisi,true
+Wed Jul 22 13:17:59 GMT+03:00 2026,Wed Jul 22 14:25:34 GMT+03:00 2026,yazılım,,Ay Ağacı,true
+Wed Jul 22 15:46:28 GMT+03:00 2026,Wed Jul 22 17:32:05 GMT+03:00 2026,Spor,,Çilekli Cupcake,true
+Wed Jul 22 18:46:23 GMT+03:00 2026,Wed Jul 22 20:17:22 GMT+03:00 2026,Hayvan Bakımı,,Misket Üzümlü Makaron,true
+Wed Jul 22 20:17:34 GMT+03:00 2026,Wed Jul 22 21:04:12 GMT+03:00 2026,Ara iş,,Yaban Mersinli Makaron,true
+Thu Jul 23 07:14:32 GMT+03:00 2026,Thu Jul 23 08:44:42 GMT+03:00 2026,Hayvan Bakımı,,Ayı Pençesi Otu,true
+Thu Jul 23 09:15:54 GMT+03:00 2026,Thu Jul 23 09:46:03 GMT+03:00 2026,Ara iş,,Ardıç,true
+Thu Jul 23 10:12:22 GMT+03:00 2026,Thu Jul 23 12:32:41 GMT+03:00 2026,Ara iş,,Ardıç,true
+Thu Jul 23 12:33:06 GMT+03:00 2026,Thu Jul 23 14:30:07 GMT+03:00 2026,Ara iş,,Açelya,true
+Thu Jul 23 15:18:31 GMT+03:00 2026,Thu Jul 23 17:08:59 GMT+03:00 2026,Ara iş,,Açelya,true
+Thu Jul 23 18:10:09 GMT+03:00 2026,Thu Jul 23 20:04:19 GMT+03:00 2026,Hayvan Bakımı,,Uzay Ağacı,true
+Fri Jul 24 07:37:00 GMT+03:00 2026,Fri Jul 24 08:37:34 GMT+03:00 2026,Hayvan Bakımı,,Matcha Azuki Pastası,true
+Fri Jul 24 09:14:39 GMT+03:00 2026,Fri Jul 24 11:35:03 GMT+03:00 2026,Ara iş,,Ayçiçeği,true
+Fri Jul 24 11:35:16 GMT+03:00 2026,Fri Jul 24 13:44:23 GMT+03:00 2026,Ara iş,,Erik Çiçeği,true
+Fri Jul 24 13:52:29 GMT+03:00 2026,Fri Jul 24 14:47:21 GMT+03:00 2026,Ara iş,,Jakaranda,true
+Fri Jul 24 17:03:05 GMT+03:00 2026,Fri Jul 24 17:27:15 GMT+03:00 2026,Ara iş,,Çilekli Makaron,true
+Fri Jul 24 21:09:04 GMT+03:00 2026,Fri Jul 24 23:09:10 GMT+03:00 2026,Hayvan Bakımı,,Çilekli Makaron,true
+Sat Jul 25 07:21:57 GMT+03:00 2026,Sat Jul 25 09:33:31 GMT+03:00 2026,Hayvan Bakımı,,Guguklu Saat,true
+Sat Jul 25 09:34:00 GMT+03:00 2026,Sat Jul 25 10:21:21 GMT+03:00 2026,Ara iş,,Gök Ağacı,true
+Sat Jul 25 10:45:18 GMT+03:00 2026,Sat Jul 25 13:45:18 GMT+03:00 2026,Ara iş,,Kedi kuyruğu söğüdü,true
+Sat Jul 25 14:02:50 GMT+03:00 2026,Sat Jul 25 16:33:05 GMT+03:00 2026,Ara iş,,Kahveli Makaron,true
+Sat Jul 25 17:53:08 GMT+03:00 2026,Sat Jul 25 19:57:50 GMT+03:00 2026,Hayvan Bakımı,,Sazlık,true
+Sun Jul 26 07:11:49 GMT+03:00 2026,Sun Jul 26 08:30:20 GMT+03:00 2026,Hayvan Bakımı,,Yıldız Mercan,true
+Sun Jul 26 08:31:15 GMT+03:00 2026,Sun Jul 26 10:36:34 GMT+03:00 2026,Ara iş,,Narenciyeli Makaron,true
+Sun Jul 26 14:22:42 GMT+03:00 2026,Sun Jul 26 17:08:39 GMT+03:00 2026,Ara iş,,Limonlu Cupcake,true
+Sun Jul 26 18:25:50 GMT+03:00 2026,Sun Jul 26 20:37:07 GMT+03:00 2026,Hayvan Bakımı,,Konfederasyon Gülü,true
+Mon Jul 27 07:20:45 GMT+03:00 2026,Mon Jul 27 10:20:45 GMT+03:00 2026,Hayvan Bakımı,,Acı biber,true
+Mon Jul 27 14:01:03 GMT+03:00 2026,Mon Jul 27 15:03:59 GMT+03:00 2026,Ara iş,,Plumeria,true
+Mon Jul 27 15:44:56 GMT+03:00 2026,Mon Jul 27 17:04:31 GMT+03:00 2026,Ara iş,,Plumeria,true
+Mon Jul 27 18:18:44 GMT+03:00 2026,Mon Jul 27 20:10:11 GMT+03:00 2026,Hayvan Bakımı,,Erik Çiçeği,true
+Tue Jul 28 07:14:05 GMT+03:00 2026,Tue Jul 28 08:48:58 GMT+03:00 2026,Hayvan Bakımı,,Mantar,true
+Tue Jul 28 09:56:04 GMT+03:00 2026,Tue Jul 28 10:35:20 GMT+03:00 2026,Ara iş,,Gümüş yaprak,true
+Tue Jul 28 11:22:21 GMT+03:00 2026,Tue Jul 28 12:26:01 GMT+03:00 2026,Ara iş,,Bataklık Selvisi,true
+Tue Jul 28 13:33:29 GMT+03:00 2026,Tue Jul 28 14:38:50 GMT+03:00 2026,yazılım,,Balon Çiçeği,true
+Tue Jul 28 15:16:07 GMT+03:00 2026,Tue Jul 28 17:39:47 GMT+03:00 2026,Spor,,Sümbül,true
+Tue Jul 28 18:49:57 GMT+03:00 2026,Tue Jul 28 20:49:45 GMT+03:00 2026,Hayvan Bakımı,,Konfederasyon Gülü,true
+Wed Jul 29 07:19:31 GMT+03:00 2026,Wed Jul 29 09:48:57 GMT+03:00 2026,Hayvan Bakımı,,Gök Ağacı,true
+Wed Jul 29 10:29:02 GMT+03:00 2026,Wed Jul 29 11:22:40 GMT+03:00 2026,Ara iş,,Yıldızlı Ağaç,true
+Wed Jul 29 12:40:32 GMT+03:00 2026,Wed Jul 29 13:46:38 GMT+03:00 2026,yazılım,,Ardıç,true
+Wed Jul 29 15:26:50 GMT+03:00 2026,Wed Jul 29 17:30:30 GMT+03:00 2026,Spor,,Hurma Ağacı,true
+Wed Jul 29 19:09:13 GMT+03:00 2026,Wed Jul 29 20:51:13 GMT+03:00 2026,Hayvan Bakımı,,Yıldız Mercan,true
+Thu Jul 30 07:14:39 GMT+03:00 2026,Thu Jul 30 08:47:42 GMT+03:00 2026,Hayvan Bakımı,,Alev Çiçeği,true
+Thu Jul 30 11:42:43 GMT+03:00 2026,Thu Jul 30 12:14:52 GMT+03:00 2026,yazılım,,Açelya,true
+Thu Jul 30 12:43:48 GMT+03:00 2026,Thu Jul 30 14:03:53 GMT+03:00 2026,yazılım,,Nilüfer,true
+Thu Jul 30 14:23:17 GMT+03:00 2026,Thu Jul 30 16:30:42 GMT+03:00 2026,yazılım,,Sardunyalar,true
+Thu Jul 30 18:23:06 GMT+03:00 2026,Thu Jul 30 20:22:18 GMT+03:00 2026,Hayvan Bakımı,,Damla Çikolatalı Cupcake,true
+Thu Jul 30 20:59:56 GMT+03:00 2026,Thu Jul 30 22:20:28 GMT+03:00 2026,yazılım,,Hayalet Mantar,true
+Fri Jul 31 07:16:55 GMT+03:00 2026,Fri Jul 31 09:04:16 GMT+03:00 2026,Hayvan Bakımı,,Akçaağaç,true
+Fri Jul 31 11:54:04 GMT+03:00 2026,Fri Jul 31 14:23:32 GMT+03:00 2026,Ara iş,,Dilek Ağacı,true
+Fri Jul 31 14:24:22 GMT+03:00 2026,Fri Jul 31 16:33:31 GMT+03:00 2026,Spor,,Lavanta,true
+Fri Jul 31 18:13:19 GMT+03:00 2026,Fri Jul 31 20:23:49 GMT+03:00 2026,Hayvan Bakımı,,Su İncisi,true
+Sat Aug 01 07:14:49 GMT+03:00 2026,Sat Aug 01 08:28:55 GMT+03:00 2026,Hayvan Bakımı,,Yalancı Portakal,true
+Sat Aug 01 18:39:29 GMT+03:00 2026,Sat Aug 01 20:24:29 GMT+03:00 2026,Hayvan Bakımı,,Dört Yapraklı Yonca,true
+Sat Aug 01 20:24:54 GMT+03:00 2026,Sat Aug 01 21:24:54 GMT+03:00 2026,Ara iş,,Yıldız Mercan,true
+Sun Aug 02 07:50:34 GMT+03:00 2026,Sun Aug 02 09:27:01 GMT+03:00 2026,Hayvan Bakımı,,Guguklu Saat,true
+Sun Aug 02 11:46:13 GMT+03:00 2026,Sun Aug 02 12:58:04 GMT+03:00 2026,Ara iş,,Kraliyet Poincianası,true
+Sun Aug 02 13:32:43 GMT+03:00 2026,Sun Aug 02 14:38:27 GMT+03:00 2026,Ara iş,,Beyaz Gül,true
+Sun Aug 02 15:02:56 GMT+03:00 2026,Sun Aug 02 16:45:43 GMT+03:00 2026,Ara iş,,Erik Çiçeği,true
+Sun Aug 02 18:01:11 GMT+03:00 2026,Sun Aug 02 20:40:10 GMT+03:00 2026,Hayvan Bakımı,,Gök Ağacı,true
+Mon Aug 03 07:14:51 GMT+03:00 2026,Mon Aug 03 08:41:51 GMT+03:00 2026,Hayvan Bakımı,,Mor Salkım,true
+Mon Aug 03 11:18:11 GMT+03:00 2026,Mon Aug 03 11:51:09 GMT+03:00 2026,Veri,,Altın Trompet Ağacı,true
+Mon Aug 03 13:08:08 GMT+03:00 2026,Mon Aug 03 14:01:46 GMT+03:00 2026,Ara iş,,Yeşil Küre,true
+Mon Aug 03 15:05:11 GMT+03:00 2026,Mon Aug 03 17:32:53 GMT+03:00 2026,Spor,,Orman Ruhu,true
+Mon Aug 03 19:04:10 GMT+03:00 2026,Mon Aug 03 20:34:11 GMT+03:00 2026,Hayvan Bakımı,,Açelya,true
+Mon Aug 03 21:56:34 GMT+03:00 2026,Mon Aug 03 22:15:26 GMT+03:00 2026,Ara iş,,Gezegen Koruyucusu,true
+Tue Aug 04 07:21:40 GMT+03:00 2026,Tue Aug 04 09:09:34 GMT+03:00 2026,Hayvan Bakımı,,Gök Ağacı,true
+Tue Aug 04 12:34:51 GMT+03:00 2026,Tue Aug 04 15:10:52 GMT+03:00 2026,Ara iş,,Dondurma Ağacı,true
+Tue Aug 04 15:11:19 GMT+03:00 2026,Tue Aug 04 18:11:19 GMT+03:00 2026,Ara iş,,Alev Çiçeği,true
+Tue Aug 04 18:47:30 GMT+03:00 2026,Tue Aug 04 20:26:15 GMT+03:00 2026,Hayvan Bakımı,,Kedi kuyruğu söğüdü,true
+Tue Aug 04 20:26:39 GMT+03:00 2026,Tue Aug 04 22:26:39 GMT+03:00 2026,Ara iş,,Ardıç,true
+Wed Aug 05 07:27:04 GMT+03:00 2026,Wed Aug 05 08:51:23 GMT+03:00 2026,Hayvan Bakımı,,Salkım Söğüt,true
+Wed Aug 05 10:09:55 GMT+03:00 2026,Wed Aug 05 11:23:38 GMT+03:00 2026,Ara iş,,Salkım Söğüt,true
+Wed Aug 05 12:07:45 GMT+03:00 2026,Wed Aug 05 12:51:19 GMT+03:00 2026,yazılım,,Bataklık Selvisi,true
+Wed Aug 05 12:52:30 GMT+03:00 2026,Wed Aug 05 13:18:26 GMT+03:00 2026,yazılım,,Rafflesia,true
+Wed Aug 05 15:41:39 GMT+03:00 2026,Wed Aug 05 17:41:56 GMT+03:00 2026,Spor,,Yıldız Yağmuru Ağacı,true
+Wed Aug 05 18:35:17 GMT+03:00 2026,Wed Aug 05 20:35:00 GMT+03:00 2026,Hayvan Bakımı,,Akçaağaç,true
+Thu Aug 06 07:23:38 GMT+03:00 2026,Thu Aug 06 08:33:07 GMT+03:00 2026,Hayvan Bakımı,,Mabet Ağacı,true
+Thu Aug 06 10:25:10 GMT+03:00 2026,Thu Aug 06 13:25:10 GMT+03:00 2026,Ara iş,,Altın Trompet Ağacı,true
+Thu Aug 06 13:35:48 GMT+03:00 2026,Thu Aug 06 15:03:46 GMT+03:00 2026,Ara iş,,Altın Trompet Ağacı,true
+Thu Aug 06 15:04:13 GMT+03:00 2026,Thu Aug 06 17:07:17 GMT+03:00 2026,Ara iş,,Mandalina Ağacı,true
+Thu Aug 06 17:07:27 GMT+03:00 2026,Thu Aug 06 17:38:11 GMT+03:00 2026,Ara iş,,Çilekli Makaron,true
+Thu Aug 06 18:41:25 GMT+03:00 2026,Thu Aug 06 20:34:08 GMT+03:00 2026,Hayvan Bakımı,,Dans Eden Orkide Hanım,true
+Fri Aug 07 07:25:56 GMT+03:00 2026,Fri Aug 07 08:42:42 GMT+03:00 2026,Hayvan Bakımı,,Gece Ağacı,true
+Fri Aug 07 11:18:42 GMT+03:00 2026,Fri Aug 07 12:43:50 GMT+03:00 2026,Ara iş,,Gök Ağacı,true
+Fri Aug 07 12:43:56 GMT+03:00 2026,Fri Aug 07 13:04:40 GMT+03:00 2026,Ara iş,,Gök Ağacı,true
+Fri Aug 07 13:05:05 GMT+03:00 2026,Fri Aug 07 15:00:59 GMT+03:00 2026,Ara iş,,Gök Ağacı,true
+Fri Aug 07 15:01:35 GMT+03:00 2026,Fri Aug 07 18:01:35 GMT+03:00 2026,Ara iş,,Yıldızlı Ağaç,true
+Fri Aug 07 19:08:43 GMT+03:00 2026,Fri Aug 07 20:18:39 GMT+03:00 2026,Hayvan Bakımı,,Matchalı Cupcake,true
+Fri Aug 07 20:19:04 GMT+03:00 2026,Fri Aug 07 21:19:04 GMT+03:00 2026,Ara iş,,Ayı Pençesi Otu,true
+Sat Aug 08 07:34:28 GMT+03:00 2026,Sat Aug 08 09:58:14 GMT+03:00 2026,Hayvan Bakımı,,Mor Salkım,true
+Sat Aug 08 14:55:27 GMT+03:00 2026,Sat Aug 08 16:53:56 GMT+03:00 2026,Spor,,Mantar,true
+Sat Aug 08 16:54:20 GMT+03:00 2026,Sat Aug 08 18:10:44 GMT+03:00 2026,Ara iş,,Kiraz Çiçeği,true
+Sat Aug 08 18:43:14 GMT+03:00 2026,Sat Aug 08 20:38:33 GMT+03:00 2026,Hayvan Bakımı,,Ardıç,true
+Sun Aug 09 07:37:08 GMT+03:00 2026,Sun Aug 09 08:32:34 GMT+03:00 2026,Hayvan Bakımı,,Ayçiçeği,true
+Sun Aug 09 14:00:08 GMT+03:00 2026,Sun Aug 09 15:09:11 GMT+03:00 2026,Ara iş,,Ayçiçeği,true
+Sun Aug 09 15:09:43 GMT+03:00 2026,Sun Aug 09 18:09:43 GMT+03:00 2026,Ara iş,,Kamelya,true
+Sun Aug 09 18:27:07 GMT+03:00 2026,Sun Aug 09 20:42:00 GMT+03:00 2026,Hayvan Bakımı,,Deve Tabanı,true
+Sun Aug 09 21:43:34 GMT+03:00 2026,Sun Aug 09 22:44:05 GMT+03:00 2026,Ara iş,,Ay Orkidesi,true
+Mon Aug 10 06:38:46 GMT+03:00 2026,Mon Aug 10 08:26:14 GMT+03:00 2026,Hayvan Bakımı,,Kraliyet Poincianası,true
+Mon Aug 10 08:26:25 GMT+03:00 2026,Mon Aug 10 11:15:21 GMT+03:00 2026,Ara iş,,Matchalı Cupcake,true
+Mon Aug 10 11:15:26 GMT+03:00 2026,Mon Aug 10 13:50:26 GMT+03:00 2026,Ara iş,,Misket Üzümlü Makaron,true
+Mon Aug 10 15:05:00 GMT+03:00 2026,Mon Aug 10 18:02:25 GMT+03:00 2026,Spor,,Beyaz Gül,true
+Mon Aug 10 19:07:07 GMT+03:00 2026,Mon Aug 10 20:32:29 GMT+03:00 2026,Hayvan Bakımı,,Bambu,true
+Tue Aug 11 08:01:16 GMT+03:00 2026,Tue Aug 11 09:47:16 GMT+03:00 2026,Hayvan Bakımı,,Venüs Sinek Kapanı,true
+Tue Aug 11 13:10:40 GMT+03:00 2026,Tue Aug 11 15:11:21 GMT+03:00 2026,Ara iş,,Venüs Sinek Kapanı,true
+Tue Aug 11 18:30:24 GMT+03:00 2026,Tue Aug 11 20:39:57 GMT+03:00 2026,Hayvan Bakımı,,Kraliyet Poincianası,true
+Wed Aug 12 07:37:35 GMT+03:00 2026,Wed Aug 12 09:12:09 GMT+03:00 2026,Hayvan Bakımı,,Limonlu Cupcake,true
+Wed Aug 12 13:01:26 GMT+03:00 2026,Wed Aug 12 14:43:56 GMT+03:00 2026,Ara iş,,Kahveli Makaron,true
+Wed Aug 12 14:44:19 GMT+03:00 2026,Wed Aug 12 16:00:53 GMT+03:00 2026,Ara iş,,Plumeria,true
+Wed Aug 12 16:01:17 GMT+03:00 2026,Wed Aug 12 17:28:24 GMT+03:00 2026,Ara iş,,Dört Yapraklı Yonca,true
+Wed Aug 12 17:31:03 GMT+03:00 2026,Wed Aug 12 20:31:03 GMT+03:00 2026,Ara iş,,Muz,true
+Wed Aug 12 20:32:51 GMT+03:00 2026,Wed Aug 12 21:47:40 GMT+03:00 2026,Hayvan Bakımı,,Maymun Ekmeği Ağacı,true
+Thu Aug 13 07:32:34 GMT+03:00 2026,Thu Aug 13 09:15:07 GMT+03:00 2026,Hayvan Bakımı,,Karpuz,true
+Thu Aug 13 13:23:28 GMT+03:00 2026,Thu Aug 13 15:31:27 GMT+03:00 2026,Ara iş,,Karanfil,true
+Thu Aug 13 18:08:30 GMT+03:00 2026,Thu Aug 13 20:37:41 GMT+03:00 2026,Hayvan Bakımı,,Ayı Pençesi Otu,true
+Fri Aug 14 08:15:27 GMT+03:00 2026,Fri Aug 14 09:57:35 GMT+03:00 2026,Hayvan Bakımı,,Ayçiçeği,true
+Fri Aug 14 09:57:52 GMT+03:00 2026,Fri Aug 14 11:39:52 GMT+03:00 2026,Ara iş,,Hurma Ağacı,true
+Fri Aug 14 11:41:06 GMT+03:00 2026,Fri Aug 14 14:20:16 GMT+03:00 2026,Ara iş,,Kahveli Makaron,true
+Fri Aug 14 14:20:28 GMT+03:00 2026,Fri Aug 14 17:20:28 GMT+03:00 2026,Ara iş,,Balon Çiçeği,true
+Fri Aug 14 19:20:44 GMT+03:00 2026,Fri Aug 14 22:20:44 GMT+03:00 2026,Ara iş,,Limonlu Cupcake,true
+Fri Aug 14 22:38:23 GMT+03:00 2026,Fri Aug 14 23:38:23 GMT+03:00 2026,Hayvan Bakımı,,Karahindiba,true
+Sat Aug 15 07:41:59 GMT+03:00 2026,Sat Aug 15 09:45:58 GMT+03:00 2026,Hayvan Bakımı,,Mandalina Ağacı,true
+Sat Aug 15 18:38:47 GMT+03:00 2026,Sat Aug 15 20:23:30 GMT+03:00 2026,Hayvan Bakımı,,Karpuz,true
+Sun Aug 16 07:32:48 GMT+03:00 2026,Sun Aug 16 09:03:06 GMT+03:00 2026,Hayvan Bakımı,,Matchalı Cupcake,true
+Mon Aug 17 07:23:24 GMT+03:00 2026,Mon Aug 17 08:42:41 GMT+03:00 2026,Hayvan Bakımı,,Sardunyalar,true
+Mon Aug 17 10:31:50 GMT+03:00 2026,Mon Aug 17 13:23:06 GMT+03:00 2026,Ara iş,,Sardunyalar,true
+Mon Aug 17 13:23:26 GMT+03:00 2026,Mon Aug 17 16:23:26 GMT+03:00 2026,Ara iş,,Ardıç,true
+Mon Aug 17 16:38:58 GMT+03:00 2026,Mon Aug 17 19:38:58 GMT+03:00 2026,Ara iş,,Ayı Pençesi Otu,true
+Mon Aug 17 19:48:06 GMT+03:00 2026,Mon Aug 17 20:55:35 GMT+03:00 2026,Hayvan Bakımı,,Kraliyet Poincianası,true
+Tue Aug 18 06:38:09 GMT+03:00 2026,Tue Aug 18 07:57:01 GMT+03:00 2026,Hayvan Bakımı,,Ayçiçeği,true
+Tue Aug 18 14:37:15 GMT+03:00 2026,Tue Aug 18 17:37:15 GMT+03:00 2026,Ara iş,,Gezegen Koruyucusu,true
+Tue Aug 18 19:48:24 GMT+03:00 2026,Tue Aug 18 21:18:24 GMT+03:00 2026,Hayvan Bakımı,,Gezegen Koruyucusu,true
+Wed Aug 19 07:23:46 GMT+03:00 2026,Wed Aug 19 08:59:11 GMT+03:00 2026,Ara iş,,Nergis,true
+Wed Aug 19 18:09:23 GMT+03:00 2026,Wed Aug 19 20:14:12 GMT+03:00 2026,Hayvan Bakımı,,Nergis,true
+Wed Aug 19 20:14:30 GMT+03:00 2026,Wed Aug 19 23:14:30 GMT+03:00 2026,Ara iş,,Yıldız Mercan,true
+Thu Aug 20 07:29:13 GMT+03:00 2026,Thu Aug 20 09:32:40 GMT+03:00 2026,Hayvan Bakımı,,Sarı Meşe Ağacı,true
+Thu Aug 20 14:15:56 GMT+03:00 2026,Thu Aug 20 17:15:56 GMT+03:00 2026,Spor,,Mor Meşe Ağacı,true
+Thu Aug 20 18:36:05 GMT+03:00 2026,Thu Aug 20 21:04:13 GMT+03:00 2026,Hayvan Bakımı,,Mavi Meşe Ağacı,true
+Fri Aug 21 07:31:54 GMT+03:00 2026,Fri Aug 21 09:22:35 GMT+03:00 2026,Hayvan Bakımı,,Pembe Meşe Ağacı,true
+Fri Aug 21 10:18:38 GMT+03:00 2026,Fri Aug 21 11:18:38 GMT+03:00 2026,Ara iş,,Elma Ağacı,true
+Fri Aug 21 15:35:46 GMT+03:00 2026,Fri Aug 21 18:35:46 GMT+03:00 2026,Spor,,Erik Çiçeği,true
+Fri Aug 21 18:56:34 GMT+03:00 2026,Fri Aug 21 21:45:16 GMT+03:00 2026,Hayvan Bakımı,,Zambak Çiçeği,true
+Sat Aug 22 07:27:35 GMT+03:00 2026,Sat Aug 22 10:27:35 GMT+03:00 2026,Hayvan Bakımı,,Dans Eden Orkide Hanım,true
+Sat Aug 22 14:35:10 GMT+03:00 2026,Sat Aug 22 16:56:11 GMT+03:00 2026,Spor,,Su Ruhu,true
+Sat Aug 22 18:23:10 GMT+03:00 2026,Sat Aug 22 20:10:12 GMT+03:00 2026,Hayvan Bakımı,,Çeltik,true
+Sun Aug 23 07:33:49 GMT+03:00 2026,Sun Aug 23 09:00:18 GMT+03:00 2026,Hayvan Bakımı,,Muz,true
+Sun Aug 23 10:00:02 GMT+03:00 2026,Sun Aug 23 12:52:07 GMT+03:00 2026,Ara iş,,Sarı Meşe Ağacı,true
+Sun Aug 23 17:46:57 GMT+03:00 2026,Sun Aug 23 20:46:57 GMT+03:00 2026,Hayvan Bakımı,,Hurma Ağacı,true
+Mon Aug 24 07:07:38 GMT+03:00 2026,Mon Aug 24 10:07:38 GMT+03:00 2026,Hayvan Bakımı,,Guguklu Saat,true
+Mon Aug 24 19:17:35 GMT+03:00 2026,Mon Aug 24 20:51:50 GMT+03:00 2026,Hayvan Bakımı,,Guguklu Saat,true
+Mon Aug 24 20:52:00 GMT+03:00 2026,Mon Aug 24 23:52:00 GMT+03:00 2026,Ara iş,,Zambak Çiçeği,true
+Tue Aug 25 07:41:37 GMT+03:00 2026,Tue Aug 25 09:10:42 GMT+03:00 2026,Hayvan Bakımı,,Narenciyeli Makaron,true
+Tue Aug 25 18:22:59 GMT+03:00 2026,Tue Aug 25 20:18:51 GMT+03:00 2026,Hayvan Bakımı,,Rafflesia,true
+Wed Aug 26 07:23:57 GMT+03:00 2026,Wed Aug 26 08:40:49 GMT+03:00 2026,Hayvan Bakımı,,Balon Çiçeği,true
+Wed Aug 26 19:07:38 GMT+03:00 2026,Wed Aug 26 20:36:35 GMT+03:00 2026,Hayvan Bakımı,,Yeşil Meşe Ağacı,true
+Thu Aug 27 07:44:18 GMT+03:00 2026,Thu Aug 27 10:44:18 GMT+03:00 2026,Hayvan Bakımı,,Yeşil Meşe Ağacı,true
+Thu Aug 27 15:23:16 GMT+03:00 2026,Thu Aug 27 18:14:34 GMT+03:00 2026,Ara iş,,Muz,true
+Thu Aug 27 18:15:12 GMT+03:00 2026,Thu Aug 27 21:15:12 GMT+03:00 2026,Hayvan Bakımı,,Dört Yapraklı Yonca,true
+Fri Aug 28 07:41:07 GMT+03:00 2026,Fri Aug 28 10:41:07 GMT+03:00 2026,Hayvan Bakımı,,Misket Üzümlü Makaron,true
+Fri Aug 28 15:53:22 GMT+03:00 2026,Fri Aug 28 17:46:25 GMT+03:00 2026,Spor,,Cadı Mantarı,true
+Fri Aug 28 18:43:16 GMT+03:00 2026,Fri Aug 28 20:44:10 GMT+03:00 2026,Hayvan Bakımı,,Alev Çiçeği,true
+Sat Aug 29 07:37:20 GMT+03:00 2026,Sat Aug 29 10:36:05 GMT+03:00 2026,Hayvan Bakımı,,Guguklu Saat,true
+Sat Aug 29 20:22:52 GMT+03:00 2026,Sat Aug 29 23:22:52 GMT+03:00 2026,Hayvan Bakımı,,Sedir Ağacı,true
+Sun Aug 30 07:31:11 GMT+03:00 2026,Sun Aug 30 10:31:11 GMT+03:00 2026,Hayvan Bakımı,,Yıldızlı Ağaç,true
+Sun Aug 30 18:31:13 GMT+03:00 2026,Sun Aug 30 21:31:13 GMT+03:00 2026,Hayvan Bakımı,,Nilüfer,true
+Mon Aug 31 06:53:10 GMT+03:00 2026,Mon Aug 31 08:01:41 GMT+03:00 2026,Hayvan Bakımı,,Karpuz,true
+Mon Aug 31 08:01:53 GMT+03:00 2026,Mon Aug 31 11:01:53 GMT+03:00 2026,Ara iş,,Lale,true
+Mon Aug 31 13:31:13 GMT+03:00 2026,Mon Aug 31 16:31:13 GMT+03:00 2026,Ara iş,,Ayı Pençesi Otu,true
+Mon Aug 31 18:43:57 GMT+03:00 2026,Mon Aug 31 20:30:08 GMT+03:00 2026,Hayvan Bakımı,,Kedi kuyruğu söğüdü,true
+Mon Aug 31 20:30:38 GMT+03:00 2026,Mon Aug 31 23:30:38 GMT+03:00 2026,Ara iş,,Sümbül,true
+Tue Sep 01 07:40:26 GMT+03:00 2026,Tue Sep 01 10:40:26 GMT+03:00 2026,Hayvan Bakımı,,Jakaranda,true
+Tue Sep 01 11:48:21 GMT+03:00 2026,Tue Sep 01 12:28:38 GMT+03:00 2026,yazılım,,Dilek Ağacı,true
+Tue Sep 01 15:14:55 GMT+03:00 2026,Tue Sep 01 18:14:55 GMT+03:00 2026,Spor,,Salkım Söğüt,true
+Tue Sep 01 18:49:43 GMT+03:00 2026,Tue Sep 01 20:19:13 GMT+03:00 2026,Hayvan Bakımı,,Bataklık Selvisi,true
+Wed Sep 02 07:26:16 GMT+03:00 2026,Wed Sep 02 09:13:34 GMT+03:00 2026,Hayvan Bakımı,,Erik Çiçeği,true
+Wed Sep 02 12:47:49 GMT+03:00 2026,Wed Sep 02 15:17:22 GMT+03:00 2026,Hayvan Bakımı,,Zambak Çiçeği,true
+Wed Sep 02 15:17:34 GMT+03:00 2026,Wed Sep 02 17:43:45 GMT+03:00 2026,Spor,,Kiraz Çiçeği,true
+Wed Sep 02 18:37:16 GMT+03:00 2026,Wed Sep 02 21:37:16 GMT+03:00 2026,Hayvan Bakımı,,Altın Trompet Ağacı,true
+Thu Sep 03 07:38:19 GMT+03:00 2026,Thu Sep 03 10:38:19 GMT+03:00 2026,Hayvan Bakımı,,Dört Yapraklı Yonca,true
+Thu Sep 03 12:04:01 GMT+03:00 2026,Thu Sep 03 14:11:02 GMT+03:00 2026,Ara iş,,Limonlu Cupcake,true
+Thu Sep 03 18:26:31 GMT+03:00 2026,Thu Sep 03 20:22:28 GMT+03:00 2026,Hayvan Bakımı,,Ay Orkidesi,true
+Fri Sep 04 07:32:36 GMT+03:00 2026,Fri Sep 04 10:32:36 GMT+03:00 2026,Hayvan Bakımı,,Ayçiçeği,true
+Fri Sep 04 14:22:37 GMT+03:00 2026,Fri Sep 04 17:22:37 GMT+03:00 2026,Ara iş,,Yıldız Yağmuru Ağacı,true
+Fri Sep 04 17:52:07 GMT+03:00 2026,Fri Sep 04 20:12:25 GMT+03:00 2026,Hayvan Bakımı,,Dondurma Ağacı,true
+Fri Sep 04 20:12:37 GMT+03:00 2026,Fri Sep 04 23:12:37 GMT+03:00 2026,Ara iş,,12. Yıldönümü Pasta Ağacı,true
+Sat Sep 05 07:41:43 GMT+03:00 2026,Sat Sep 05 09:38:52 GMT+03:00 2026,Hayvan Bakımı,,Altın Trompet Ağacı,true
+Sat Sep 05 19:59:30 GMT+03:00 2026,Sat Sep 05 22:59:30 GMT+03:00 2026,Hayvan Bakımı,,Altın Trompet Ağacı,true
+Sun Sep 06 07:11:49 GMT+03:00 2026,Sun Sep 06 09:13:08 GMT+03:00 2026,Hayvan Bakımı,,Ayı Pençesi Otu,true
+Sun Sep 06 18:14:02 GMT+03:00 2026,Sun Sep 06 20:23:55 GMT+03:00 2026,Hayvan Bakımı,,Kiraz Çiçeği,true
+Mon Sep 07 18:42:22 GMT+03:00 2026,Mon Sep 07 21:42:22 GMT+03:00 2026,Hayvan Bakımı,,Mabet Ağacı,true
+Fri Sep 11 18:26:36 GMT+03:00 2026,Fri Sep 11 19:51:46 GMT+03:00 2026,Hayvan Bakımı,,Ayçiçeği,true
+Sat Sep 12 07:43:26 GMT+03:00 2026,Sat Sep 12 10:43:26 GMT+03:00 2026,Hayvan Bakımı,,Jakaranda,true
+Sat Sep 12 17:57:26 GMT+03:00 2026,Sat Sep 12 20:39:17 GMT+03:00 2026,Hayvan Bakımı,,Sardunyalar,true
+Sun Sep 13 07:43:06 GMT+03:00 2026,Sun Sep 13 10:43:06 GMT+03:00 2026,Hayvan Bakımı,,Damla Çikolatalı Cupcake,true
+Sun Sep 13 17:20:15 GMT+03:00 2026,Sun Sep 13 20:20:15 GMT+03:00 2026,Hayvan Bakımı,,Yaban Mersinli Makaron,true
+Mon Sep 14 07:42:11 GMT+03:00 2026,Mon Sep 14 10:42:11 GMT+03:00 2026,Hayvan Bakımı,,Su Ruhu,true
+Mon Sep 14 16:03:11 GMT+03:00 2026,Mon Sep 14 18:16:59 GMT+03:00 2026,Spor,,Akçaağaç,true
+Mon Sep 14 18:30:52 GMT+03:00 2026,Mon Sep 14 21:10:00 GMT+03:00 2026,Hayvan Bakımı,,Nilüfer,true
+Tue Sep 15 07:37:01 GMT+03:00 2026,Tue Sep 15 10:37:01 GMT+03:00 2026,Hayvan Bakımı,,Kraliyet Poincianası,true
+Tue Sep 15 14:50:11 GMT+03:00 2026,Tue Sep 15 16:32:29 GMT+03:00 2026,Spor,,Pembe Meşe Ağacı,true
+Tue Sep 15 18:08:36 GMT+03:00 2026,Tue Sep 15 20:44:02 GMT+03:00 2026,Hayvan Bakımı,,Çeltik,true
+Wed Sep 16 07:58:34 GMT+03:00 2026,Wed Sep 16 10:23:31 GMT+03:00 2026,Hayvan Bakımı,,Zambak Çiçeği,true
+Wed Sep 16 13:09:43 GMT+03:00 2026,Wed Sep 16 14:15:37 GMT+03:00 2026,yazılım,,Maymun Ekmeği Ağacı,true
+Wed Sep 16 15:01:48 GMT+03:00 2026,Wed Sep 16 16:04:09 GMT+03:00 2026,yazılım,,Karpuz,true
+Wed Sep 16 16:16:19 GMT+03:00 2026,Wed Sep 16 16:44:16 GMT+03:00 2026,yazılım,,Hurma Ağacı,true
+Wed Sep 16 18:09:21 GMT+03:00 2026,Wed Sep 16 20:26:01 GMT+03:00 2026,Hayvan Bakımı,,Nergis,true
+Thu Sep 17 07:52:10 GMT+03:00 2026,Thu Sep 17 08:57:44 GMT+03:00 2026,Hayvan Bakımı,,Karahindiba,true
+Thu Sep 17 11:12:30 GMT+03:00 2026,Thu Sep 17 12:15:03 GMT+03:00 2026,yazılım,,Çilekli Cupcake,true
+Thu Sep 17 15:05:35 GMT+03:00 2026,Thu Sep 17 18:05:35 GMT+03:00 2026,Spor,,Açelya,true
+Thu Sep 17 20:10:12 GMT+03:00 2026,Thu Sep 17 22:10:12 GMT+03:00 2026,Hayvan Bakımı,,Açelya,true
+Fri Sep 18 07:49:08 GMT+03:00 2026,Fri Sep 18 09:06:29 GMT+03:00 2026,Hayvan Bakımı,,Hayalet Mantar,true
+Fri Sep 18 17:54:37 GMT+03:00 2026,Fri Sep 18 20:54:37 GMT+03:00 2026,Hayvan Bakımı,,Kahveli Makaron,true
+Sat Sep 19 07:49:44 GMT+03:00 2026,Sat Sep 19 10:32:45 GMT+03:00 2026,Hayvan Bakımı,,Guguklu Saat,true
+Sat Sep 19 15:25:37 GMT+03:00 2026,Sat Sep 19 16:19:32 GMT+03:00 2026,yazılım,,Guguklu Saat,true
+Sat Sep 19 18:06:41 GMT+03:00 2026,Sat Sep 19 20:14:56 GMT+03:00 2026,Hayvan Bakımı,,Mavi Meşe Ağacı,true
+Sun Sep 20 07:24:58 GMT+03:00 2026,Sun Sep 20 10:24:58 GMT+03:00 2026,Hayvan Bakımı,,Sarı Meşe Ağacı,true
+Sun Sep 20 18:23:41 GMT+03:00 2026,Sun Sep 20 20:19:35 GMT+03:00 2026,Hayvan Bakımı,,Mor Meşe Ağacı,true
+Mon Sep 21 07:41:06 GMT+03:00 2026,Mon Sep 21 10:36:06 GMT+03:00 2026,Hayvan Bakımı,,Dört Yapraklı Yonca,true
+Mon Sep 21 14:48:33 GMT+03:00 2026,Mon Sep 21 17:48:33 GMT+03:00 2026,Spor,,Elma Ağacı,true
+Mon Sep 21 18:16:35 GMT+03:00 2026,Mon Sep 21 20:22:36 GMT+03:00 2026,Hayvan Bakımı,,Yeşil Meşe Ağacı,true
+Tue Sep 22 07:52:37 GMT+03:00 2026,Tue Sep 22 10:31:28 GMT+03:00 2026,Hayvan Bakımı,,Aşıklar Ağacı,true
+Tue Sep 22 18:12:06 GMT+03:00 2026,Tue Sep 22 21:12:06 GMT+03:00 2026,Hayvan Bakımı,,Matchalı Cupcake,true
+Wed Sep 23 07:44:05 GMT+03:00 2026,Wed Sep 23 09:41:34 GMT+03:00 2026,Hayvan Bakımı,,Kaktüs,true
+Wed Sep 23 15:11:43 GMT+03:00 2026,Wed Sep 23 18:11:43 GMT+03:00 2026,Spor,,Su Ruhu,true
+Wed Sep 23 18:14:02 GMT+03:00 2026,Wed Sep 23 20:25:48 GMT+03:00 2026,Hayvan Bakımı,,Çeltik,true
+Thu Sep 24 07:55:55 GMT+03:00 2026,Thu Sep 24 09:33:05 GMT+03:00 2026,Hayvan Bakımı,,Karpuz,true
+Thu Sep 24 18:07:41 GMT+03:00 2026,Thu Sep 24 20:33:18 GMT+03:00 2026,Hayvan Bakımı,,Bambu,true
+Fri Sep 25 07:53:05 GMT+03:00 2026,Fri Sep 25 10:02:38 GMT+03:00 2026,Hayvan Bakımı,,Zambak Çiçeği,true
+Fri Sep 25 17:44:44 GMT+03:00 2026,Fri Sep 25 19:55:44 GMT+03:00 2026,Hayvan Bakımı,,Karanfil,true
+Sat Sep 26 07:39:18 GMT+03:00 2026,Sat Sep 26 09:05:12 GMT+03:00 2026,Hayvan Bakımı,,Matchalı Cupcake,true
+Sat Sep 26 17:44:18 GMT+03:00 2026,Sat Sep 26 19:51:40 GMT+03:00 2026,Hayvan Bakımı,,Yaban Mersinli Makaron,true
+Sun Sep 27 07:43:36 GMT+03:00 2026,Sun Sep 27 10:43:36 GMT+03:00 2026,Hayvan Bakımı,,Limonlu Cupcake,true
+Sun Sep 27 18:16:57 GMT+03:00 2026,Sun Sep 27 19:59:11 GMT+03:00 2026,Hayvan Bakımı,,Cadı Mantarı,true
+Mon Sep 28 07:45:43 GMT+03:00 2026,Mon Sep 28 08:48:34 GMT+03:00 2026,Hayvan Bakımı,,Rafflesia,true
+Mon Sep 28 17:49:45 GMT+03:00 2026,Mon Sep 28 19:53:46 GMT+03:00 2026,Hayvan Bakımı,,Orman Ruhu,true
+Tue Sep 29 07:44:04 GMT+03:00 2026,Tue Sep 29 08:43:12 GMT+03:00 2026,Hayvan Bakımı,,Balon Çiçeği,true
+Tue Sep 29 17:54:56 GMT+03:00 2026,Tue Sep 29 20:54:56 GMT+03:00 2026,Hayvan Bakımı,,Venüs Sinek Kapanı,true
+Wed Sep 30 07:48:24 GMT+03:00 2026,Wed Sep 30 10:48:24 GMT+03:00 2026,Hayvan Bakımı,,Hayalet Mantar,true
+Fri Oct 09 13:23:19 GMT+03:00 2026,Fri Oct 09 16:23:19 GMT+03:00 2026,Spor,,Lale,true
+Fri Oct 09 18:00:56 GMT+03:00 2026,Fri Oct 09 19:41:18 GMT+03:00 2026,Hayvan Bakımı,,Boynuzlu eğrelti otu,true
+Sat Oct 10 07:43:35 GMT+03:00 2026,Sat Oct 10 08:40:42 GMT+03:00 2026,Hayvan Bakımı,,Gelincik,true
+Sat Oct 10 10:43:38 GMT+03:00 2026,Sat Oct 10 13:43:38 GMT+03:00 2026,Ara iş,,Para Servet Ağacı,true
+Sat Oct 10 14:33:34 GMT+03:00 2026,Sat Oct 10 17:33:34 GMT+03:00 2026,Spor,,Alevli Katy,true
+Sat Oct 10 18:08:23 GMT+03:00 2026,Sat Oct 10 20:01:43 GMT+03:00 2026,Hayvan Bakımı,,Kağıt Huşu,true
+Sun Oct 11 07:48:34 GMT+03:00 2026,Sun Oct 11 08:52:07 GMT+03:00 2026,Hayvan Bakımı,,Çikolatalı Marshmallow Ağacı,true
+Sun Oct 11 15:58:47 GMT+03:00 2026,Sun Oct 11 16:46:46 GMT+03:00 2026,Kitap,,Kayısı Ağacı,true
+Sun Oct 11 18:40:06 GMT+03:00 2026,Sun Oct 11 20:45:06 GMT+03:00 2026,Hayvan Bakımı,,Juliet Gülü,true
+Mon Oct 12 07:22:47 GMT+03:00 2026,Mon Oct 12 09:03:17 GMT+03:00 2026,Hayvan Bakımı,,Yıldız Mercan,true
+Mon Oct 12 12:40:34 GMT+03:00 2026,Mon Oct 12 13:26:19 GMT+03:00 2026,Kitap,,Mavi Meşe Ağacı,true
+Mon Oct 12 14:43:30 GMT+03:00 2026,Mon Oct 12 16:39:02 GMT+03:00 2026,Spor,,Gelincik,true
+Mon Oct 12 17:47:48 GMT+03:00 2026,Mon Oct 12 20:47:48 GMT+03:00 2026,Hayvan Bakımı,,Siklamen,true
+Tue Oct 13 07:35:39 GMT+03:00 2026,Tue Oct 13 09:00:53 GMT+03:00 2026,Hayvan Bakımı,,Boynuzlu eğrelti otu,true
+Tue Oct 13 10:08:32 GMT+03:00 2026,Tue Oct 13 10:37:11 GMT+03:00 2026,Kitap,,Pembe Gül,true
+Tue Oct 13 14:22:53 GMT+03:00 2026,Tue Oct 13 17:18:06 GMT+03:00 2026,Spor,,Yıldız Çiçeği,true
+Tue Oct 13 17:25:11 GMT+03:00 2026,Tue Oct 13 20:25:11 GMT+03:00 2026,Hayvan Bakımı,,Muz,true
+Wed Oct 14 07:31:22 GMT+03:00 2026,Wed Oct 14 10:31:22 GMT+03:00 2026,Hayvan Bakımı,,Pembe Gül,true
+Wed Oct 14 16:05:41 GMT+03:00 2026,Wed Oct 14 16:20:08 GMT+03:00 2026,Kitap,,Yıldız Mercan,true
+Wed Oct 14 17:46:54 GMT+03:00 2026,Wed Oct 14 19:32:53 GMT+03:00 2026,Hayvan Bakımı,,Karaorman Pastası,true
+Thu Oct 15 07:49:22 GMT+03:00 2026,Thu Oct 15 09:00:02 GMT+03:00 2026,Hayvan Bakımı,,Yıldızlı Ağaç,true
+Thu Oct 15 15:16:33 GMT+03:00 2026,Thu Oct 15 16:40:52 GMT+03:00 2026,Spor,,Su Ruhu,true
+Thu Oct 15 17:39:52 GMT+03:00 2026,Thu Oct 15 19:40:19 GMT+03:00 2026,Hayvan Bakımı,,Süsen Çiçeği,true
+Fri Oct 16 07:49:24 GMT+03:00 2026,Fri Oct 16 09:02:42 GMT+03:00 2026,Hayvan Bakımı,,Kağıt Huşu,true
+Fri Oct 16 14:11:05 GMT+03:00 2026,Fri Oct 16 14:40:59 GMT+03:00 2026,Kitap,,Aslanağzı,true
+Fri Oct 16 15:15:05 GMT+03:00 2026,Fri Oct 16 15:36:27 GMT+03:00 2026,Kitap,,Cennet Kuşu,true
+Fri Oct 16 17:34:37 GMT+03:00 2026,Fri Oct 16 20:00:48 GMT+03:00 2026,Hayvan Bakımı,,Çikolatalı Marshmallow Ağacı,true
+Sat Oct 17 07:27:41 GMT+03:00 2026,Sat Oct 17 08:37:36 GMT+03:00 2026,Hayvan Bakımı,,Kaktüs,true
+Sat Oct 17 15:19:27 GMT+03:00 2026,Sat Oct 17 17:18:34 GMT+03:00 2026,Spor,,Siklamen,true
+Sat Oct 17 17:33:11 GMT+03:00 2026,Sat Oct 17 19:20:18 GMT+03:00 2026,Hayvan Bakımı,,Kayısı Ağacı,true
+Sun Oct 18 07:18:31 GMT+03:00 2026,Sun Oct 18 08:23:24 GMT+03:00 2026,Hayvan Bakımı,,Juliet Gülü,true
+Sun Oct 18 17:37:52 GMT+03:00 2026,Sun Oct 18 19:34:59 GMT+03:00 2026,Hayvan Bakımı,,Süsen Çiçeği,true
+Mon Oct 19 07:45:27 GMT+03:00 2026,Mon Oct 19 08:57:01 GMT+03:00 2026,Hayvan Bakımı,,Siklamen,true
+Mon Oct 19 14:49:10 GMT+03:00 2026,Mon Oct 19 17:26:59 GMT+03:00 2026,Spor,,Alevli Katy,true
+Mon Oct 19 17:27:59 GMT+03:00 2026,Mon Oct 19 19:29:24 GMT+03:00 2026,Hayvan Bakımı,,Pembe Meşe Ağacı,true
+Tue Oct 20 07:41:08 GMT+03:00 2026,Tue Oct 20 09:01:22 GMT+03:00 2026,Hayvan Bakımı,,Misket Üzümlü Makaron,true
+Tue Oct 20 14:24:11 GMT+03:00 2026,Tue Oct 20 16:40:08 GMT+03:00 2026,Spor,,Para Servet Ağacı,true
+Tue Oct 20 17:52:50 GMT+03:00 2026,Tue Oct 20 20:52:50 GMT+03:00 2026,Hayvan Bakımı,,Dans Eden Orkide Hanım,true
+Wed Oct 21 07:36:40 GMT+03:00 2026,Wed Oct 21 09:07:20 GMT+03:00 2026,Hayvan Bakımı,,Akçaağaç,true
+Wed Oct 21 17:48:41 GMT+03:00 2026,Wed Oct 21 19:47:11 GMT+03:00 2026,Hayvan Bakımı,,Gümüş yaprak,true
+Thu Oct 22 07:50:16 GMT+03:00 2026,Thu Oct 22 09:22:30 GMT+03:00 2026,Hayvan Bakımı,,Çikolatalı Marshmallow Ağacı,true
+Thu Oct 22 15:24:09 GMT+03:00 2026,Thu Oct 22 17:35:24 GMT+03:00 2026,Spor,,Cennet Kuşu,true
+Thu Oct 22 17:53:32 GMT+03:00 2026,Thu Oct 22 19:45:06 GMT+03:00 2026,Hayvan Bakımı,,Boynuzlu eğrelti otu,true
+Fri Oct 23 07:51:15 GMT+03:00 2026,Fri Oct 23 09:09:40 GMT+03:00 2026,Hayvan Bakımı,,Pembe Gül,true
+Fri Oct 23 17:35:32 GMT+03:00 2026,Fri Oct 23 20:35:32 GMT+03:00 2026,Hayvan Bakımı,,Mavi Meşe Ağacı,true
+Sat Oct 24 07:41:41 GMT+03:00 2026,Sat Oct 24 09:28:26 GMT+03:00 2026,Hayvan Bakımı,,Gelincik,true
+Sat Oct 24 17:54:51 GMT+03:00 2026,Sat Oct 24 19:38:19 GMT+03:00 2026,Hayvan Bakımı,,Allium,true
+Sun Oct 25 07:39:15 GMT+03:00 2026,Sun Oct 25 08:41:06 GMT+03:00 2026,Hayvan Bakımı,,Ayı Pençesi Otu,true
+Sun Oct 25 18:06:16 GMT+03:00 2026,Sun Oct 25 19:43:01 GMT+03:00 2026,Hayvan Bakımı,,Hurma Ağacı,true
+Mon Oct 26 07:42:47 GMT+03:00 2026,Mon Oct 26 10:42:47 GMT+03:00 2026,Hayvan Bakımı,,Alev Çiçeği,true
+Mon Oct 26 12:26:00 GMT+03:00 2026,Mon Oct 26 15:26:00 GMT+03:00 2026,Ara iş,,Çilekli Makaron,true
+Tue Oct 27 17:58:06 GMT+03:00 2026,Tue Oct 27 19:39:47 GMT+03:00 2026,Hayvan Bakımı,,Erik Çiçeği,true
+Wed Oct 28 18:03:04 GMT+03:00 2026,Wed Oct 28 19:46:14 GMT+03:00 2026,Hayvan Bakımı,,Su Ruhu,true
+Fri Oct 30 07:37:12 GMT+03:00 2026,Fri Oct 30 08:53:07 GMT+03:00 2026,Hayvan Bakımı,,Kar Tanesi Çalısı,true
+Fri Oct 30 15:03:45 GMT+03:00 2026,Fri Oct 30 17:58:46 GMT+03:00 2026,Spor,,Mandalina Ağacı,true
+Fri Oct 30 17:59:12 GMT+03:00 2026,Fri Oct 30 19:44:20 GMT+03:00 2026,Hayvan Bakımı,,Damla Çikolatalı Cupcake,true
+Sat Oct 31 07:50:25 GMT+03:00 2026,Sat Oct 31 09:34:50 GMT+03:00 2026,Hayvan Bakımı,,Çin Bambu Ağacı,true
+Sat Oct 31 14:56:04 GMT+03:00 2026,Sat Oct 31 17:49:49 GMT+03:00 2026,Spor,,Gök Ağacı,true
+Sat Oct 31 17:50:06 GMT+03:00 2026,Sat Oct 31 19:35:40 GMT+03:00 2026,Hayvan Bakımı,,Altın Trompet Ağacı,true
+Sun Nov 01 07:49:17 GMT+03:00 2026,Sun Nov 01 10:49:17 GMT+03:00 2026,Hayvan Bakımı,,Elma Ağacı,true
+Sun Nov 01 17:58:44 GMT+03:00 2026,Sun Nov 01 19:50:17 GMT+03:00 2026,Hayvan Bakımı,,Fener Çiçeği,true
+Mon Nov 02 07:35:45 GMT+03:00 2026,Mon Nov 02 08:49:56 GMT+03:00 2026,Hayvan Bakımı,,Kraliyet Poincianası,true
+Mon Nov 02 10:29:39 GMT+03:00 2026,Mon Nov 02 13:29:39 GMT+03:00 2026,Kariyer Hazırlığı,,Sümbül,true
+Mon Nov 02 15:30:53 GMT+03:00 2026,Mon Nov 02 17:42:45 GMT+03:00 2026,Spor,,Lale,true
+Mon Nov 02 18:07:36 GMT+03:00 2026,Mon Nov 02 19:51:10 GMT+03:00 2026,Hayvan Bakımı,,Alacakaranlık Muhafızı,true
+Tue Nov 03 07:52:39 GMT+03:00 2026,Tue Nov 03 09:13:42 GMT+03:00 2026,Hayvan Bakımı,,Salkım Söğüt,true
+Tue Nov 03 10:46:57 GMT+03:00 2026,Tue Nov 03 13:46:57 GMT+03:00 2026,Kariyer Hazırlığı,,Açelya,true
+Tue Nov 03 15:06:51 GMT+03:00 2026,Tue Nov 03 17:34:06 GMT+03:00 2026,Spor,,Erik Çiçeği,true
+Tue Nov 03 17:34:47 GMT+03:00 2026,Tue Nov 03 19:58:20 GMT+03:00 2026,Hayvan Bakımı,,Kahveli Makaron,true
+Wed Nov 04 07:46:25 GMT+03:00 2026,Wed Nov 04 09:11:41 GMT+03:00 2026,Hayvan Bakımı,,Tek Boynuzlu At Ağacı,true
+Wed Nov 04 13:44:04 GMT+03:00 2026,Wed Nov 04 16:14:04 GMT+03:00 2026,Spor,,Rafflesia,true
+Wed Nov 04 18:03:57 GMT+03:00 2026,Wed Nov 04 19:49:37 GMT+03:00 2026,Hayvan Bakımı,,Hurma Ağacı,true
+Thu Nov 05 07:51:56 GMT+03:00 2026,Thu Nov 05 09:28:59 GMT+03:00 2026,Hayvan Bakımı,,Para Servet Ağacı,true
+Thu Nov 05 14:10:19 GMT+03:00 2026,Thu Nov 05 16:15:27 GMT+03:00 2026,Spor,,Balon Çiçeği,true
+Thu Nov 05 18:00:59 GMT+03:00 2026,Thu Nov 05 20:06:11 GMT+03:00 2026,Hayvan Bakımı,,Dans Eden Orkide Hanım,true
+Fri Nov 06 07:44:54 GMT+03:00 2026,Fri Nov 06 08:59:19 GMT+03:00 2026,Hayvan Bakımı,,Bambu,true
+Fri Nov 06 17:43:13 GMT+03:00 2026,Fri Nov 06 19:35:17 GMT+03:00 2026,Hayvan Bakımı,,Akçaağaç,true
+Mon Nov 16 11:58:46 GMT+03:00 2026,Mon Nov 16 14:58:46 GMT+03:00 2026,Kariyer Hazırlığı,,Boynuzlu eğrelti otu,true
+Mon Nov 16 15:12:45 GMT+03:00 2026,Mon Nov 16 17:56:13 GMT+03:00 2026,Spor,,Aslanağzı,true
+Mon Nov 16 18:03:02 GMT+03:00 2026,Mon Nov 16 19:59:54 GMT+03:00 2026,Hayvan Bakımı,,Aynısefa çiçeği,true
+Tue Nov 17 08:11:18 GMT+03:00 2026,Tue Nov 17 10:20:31 GMT+03:00 2026,Hayvan Bakımı,,Aynısefa çiçeği,true
+Tue Nov 17 11:18:37 GMT+03:00 2026,Tue Nov 17 13:30:04 GMT+03:00 2026,Kariyer Hazırlığı,,Gelincik,true
+Tue Nov 17 14:07:43 GMT+03:00 2026,Tue Nov 17 14:28:46 GMT+03:00 2026,Kitap,,Kaktüs,true
+Tue Nov 17 15:18:20 GMT+03:00 2026,Tue Nov 17 18:16:49 GMT+03:00 2026,Spor,,Pembe Gül,true
+Tue Nov 17 18:17:09 GMT+03:00 2026,Tue Nov 17 19:52:54 GMT+03:00 2026,Hayvan Bakımı,,Hurma Ağacı,true
+Tue Nov 17 20:50:23 GMT+03:00 2026,Tue Nov 17 22:04:53 GMT+03:00 2026,Kariyer Hazırlığı,,Hayalet Mantar,true
+Wed Nov 18 07:54:40 GMT+03:00 2026,Wed Nov 18 10:54:40 GMT+03:00 2026,Hayvan Bakımı,,Yeşil Meşe Ağacı,true
+Wed Nov 18 11:00:44 GMT+03:00 2026,Wed Nov 18 14:00:44 GMT+03:00 2026,Kariyer Hazırlığı,,Gümüş yaprak,true
+Wed Nov 18 14:16:15 GMT+03:00 2026,Wed Nov 18 17:16:15 GMT+03:00 2026,Kariyer Hazırlığı,,Cennet Kuşu,true
+Wed Nov 18 17:35:12 GMT+03:00 2026,Wed Nov 18 19:53:33 GMT+03:00 2026,Hayvan Bakımı,,Çeltik,true
+Wed Nov 18 20:05:58 GMT+03:00 2026,Wed Nov 18 21:43:48 GMT+03:00 2026,Kariyer Hazırlığı,,Mor Meşe Ağacı,true
+Thu Nov 19 07:54:03 GMT+03:00 2026,Thu Nov 19 09:25:20 GMT+03:00 2026,Hayvan Bakımı,,Narenciyeli Makaron,true
+Thu Nov 19 18:19:08 GMT+03:00 2026,Thu Nov 19 20:48:32 GMT+03:00 2026,Hayvan Bakımı,,Siklamen,true
+Fri Nov 20 07:49:08 GMT+03:00 2026,Fri Nov 20 09:20:32 GMT+03:00 2026,Hayvan Bakımı,,Kraliyet Poincianası,true
+Fri Nov 20 11:32:15 GMT+03:00 2026,Fri Nov 20 14:06:15 GMT+03:00 2026,Ara iş,,Yıldız Çiçeği,true
+Fri Nov 20 14:06:29 GMT+03:00 2026,Fri Nov 20 17:06:29 GMT+03:00 2026,Ara iş,,Su Ruhu,true
+Fri Nov 20 18:21:44 GMT+03:00 2026,Fri Nov 20 19:47:03 GMT+03:00 2026,Hayvan Bakımı,,Mor Meşe Ağacı,true
+Fri Nov 20 19:47:29 GMT+03:00 2026,Fri Nov 20 22:09:10 GMT+03:00 2026,Ara iş,,Kahveli Makaron,true
+Sat Nov 21 07:58:49 GMT+03:00 2026,Sat Nov 21 09:36:12 GMT+03:00 2026,Hayvan Bakımı,,Hurma Ağacı,true
+Sat Nov 21 11:21:28 GMT+03:00 2026,Sat Nov 21 13:34:21 GMT+03:00 2026,Kariyer Hazırlığı,,Dört Yapraklı Yonca,true
+Sat Nov 21 14:28:46 GMT+03:00 2026,Sat Nov 21 16:44:38 GMT+03:00 2026,Spor,,Korkuluk,true
+Sat Nov 21 17:44:26 GMT+03:00 2026,Sat Nov 21 20:44:26 GMT+03:00 2026,Hayvan Bakımı,,Elma Ağacı,true
+Sat Nov 21 21:34:51 GMT+03:00 2026,Sat Nov 21 22:58:00 GMT+03:00 2026,Kariyer Hazırlığı,,Aşıklar Ağacı,true
+Sun Nov 22 07:33:44 GMT+03:00 2026,Sun Nov 22 10:33:44 GMT+03:00 2026,Hayvan Bakımı,,Kedi kuyruğu söğüdü,true
+Sun Nov 22 10:36:42 GMT+03:00 2026,Sun Nov 22 12:25:15 GMT+03:00 2026,Ara iş,,Kayısı Ağacı,true
+Sun Nov 22 13:00:06 GMT+03:00 2026,Sun Nov 22 13:45:06 GMT+03:00 2026,Ara iş,,Kayısı Ağacı,true
+Sun Nov 22 13:45:16 GMT+03:00 2026,Sun Nov 22 15:36:30 GMT+03:00 2026,Ara iş,,Cadı Mantarı,true
+Sun Nov 22 15:36:38 GMT+03:00 2026,Sun Nov 22 17:43:22 GMT+03:00 2026,Ara iş,,Sardunyalar,true
+Sun Nov 22 17:43:39 GMT+03:00 2026,Sun Nov 22 20:43:39 GMT+03:00 2026,Hayvan Bakımı,,12. Yıldönümü Pasta Ağacı,true
+Mon Nov 23 07:47:29 GMT+03:00 2026,Mon Nov 23 10:47:29 GMT+03:00 2026,Hayvan Bakımı,,Jakaranda,true
+Mon Nov 23 11:32:08 GMT+03:00 2026,Mon Nov 23 13:39:27 GMT+03:00 2026,Ara iş,,Muz,true
+Mon Nov 23 13:39:38 GMT+03:00 2026,Mon Nov 23 15:10:08 GMT+03:00 2026,Ara iş,,Misket Üzümlü Makaron,true
+Mon Nov 23 15:10:16 GMT+03:00 2026,Mon Nov 23 16:32:07 GMT+03:00 2026,Ara iş,,Aynısefa çiçeği,true
+Mon Nov 23 17:33:39 GMT+03:00 2026,Mon Nov 23 19:51:32 GMT+03:00 2026,Hayvan Bakımı,,Damla Çikolatalı Cupcake,true
+Tue Nov 24 07:43:43 GMT+03:00 2026,Tue Nov 24 09:25:28 GMT+03:00 2026,Hayvan Bakımı,,Gül,true
+Tue Nov 24 10:24:59 GMT+03:00 2026,Tue Nov 24 13:24:59 GMT+03:00 2026,Kariyer Hazırlığı,,Mavi Çiçek,true
+Tue Nov 24 15:09:58 GMT+03:00 2026,Tue Nov 24 17:27:11 GMT+03:00 2026,Spor,,Altın Kanatlar,true
+Tue Nov 24 17:56:55 GMT+03:00 2026,Tue Nov 24 19:59:11 GMT+03:00 2026,Hayvan Bakımı,,Çikolatalı Marshmallow Ağacı,true
+Tue Nov 24 21:14:17 GMT+03:00 2026,Tue Nov 24 22:17:29 GMT+03:00 2026,Kariyer Hazırlığı,,Aslanağzı,true
+Wed Nov 25 07:41:52 GMT+03:00 2026,Wed Nov 25 10:31:06 GMT+03:00 2026,Hayvan Bakımı,,Yaban Mersinli Cupcake,true
+Wed Nov 25 10:35:33 GMT+03:00 2026,Wed Nov 25 13:35:33 GMT+03:00 2026,Kariyer Hazırlığı,,Sarı Meşe Ağacı,true
+Wed Nov 25 14:38:12 GMT+03:00 2026,Wed Nov 25 16:56:57 GMT+03:00 2026,Spor,,Mavi Meşe Ağacı,true
+Wed Nov 25 17:43:38 GMT+03:00 2026,Wed Nov 25 19:28:34 GMT+03:00 2026,Hayvan Bakımı,,Mor Salkım,true
+Wed Nov 25 21:05:07 GMT+03:00 2026,Wed Nov 25 21:48:02 GMT+03:00 2026,Kariyer Hazırlığı,,Mor Salkım,true
+Thu Nov 26 07:42:51 GMT+03:00 2026,Thu Nov 26 10:42:51 GMT+03:00 2026,Hayvan Bakımı,,Bataklık Selvisi,true
+Thu Nov 26 10:54:31 GMT+03:00 2026,Thu Nov 26 13:18:09 GMT+03:00 2026,Ara iş,,Sazlık,true
+Thu Nov 26 13:18:18 GMT+03:00 2026,Thu Nov 26 14:42:08 GMT+03:00 2026,Ara iş,,Gökkuşağı Okaliptüsü,true
+Thu Nov 26 14:42:25 GMT+03:00 2026,Thu Nov 26 17:30:48 GMT+03:00 2026,Ara iş,,Dans Eden Orkide Hanım,true
+Thu Nov 26 17:31:08 GMT+03:00 2026,Thu Nov 26 19:41:53 GMT+03:00 2026,Hayvan Bakımı,,Sazlık,true
+Fri Nov 27 07:38:25 GMT+03:00 2026,Fri Nov 27 08:59:20 GMT+03:00 2026,Hayvan Bakımı,,Erik Çiçeği,true
+Fri Nov 27 10:13:06 GMT+03:00 2026,Fri Nov 27 13:10:12 GMT+03:00 2026,Ara iş,,Ayı Pençesi Otu,true
+Fri Nov 27 13:10:42 GMT+03:00 2026,Fri Nov 27 15:42:51 GMT+03:00 2026,Ara iş,,Puantiyeli begonya,true
+Fri Nov 27 15:43:15 GMT+03:00 2026,Fri Nov 27 17:27:48 GMT+03:00 2026,Ara iş,,Alev Çiçeği,true
+Fri Nov 27 17:28:19 GMT+03:00 2026,Fri Nov 27 19:48:35 GMT+03:00 2026,Hayvan Bakımı,,Nilüfer,true
+Sat Nov 28 07:43:21 GMT+03:00 2026,Sat Nov 28 10:43:21 GMT+03:00 2026,Hayvan Bakımı,,Yıldız Mercan,true
+Sat Nov 28 10:59:10 GMT+03:00 2026,Sat Nov 28 13:22:35 GMT+03:00 2026,Kariyer Hazırlığı,,Buz Kristali Çiçeği,true
+Sat Nov 28 14:50:27 GMT+03:00 2026,Sat Nov 28 16:27:34 GMT+03:00 2026,Spor,,Lale,true
+Sat Nov 28 17:30:05 GMT+03:00 2026,Sat Nov 28 20:30:05 GMT+03:00 2026,Hayvan Bakımı,,Şeker Ağacı,true
+Sun Nov 29 07:45:30 GMT+03:00 2026,Sun Nov 29 09:42:13 GMT+03:00 2026,Hayvan Bakımı,,Allium,true
+Sun Nov 29 11:08:55 GMT+03:00 2026,Sun Nov 29 13:32:03 GMT+03:00 2026,Ara iş,,Korkuluk,true
+Sun Nov 29 17:35:52 GMT+03:00 2026,Sun Nov 29 20:00:25 GMT+03:00 2026,Hayvan Bakımı,,Serpilen Ot,true
+Mon Nov 30 07:44:25 GMT+03:00 2026,Mon Nov 30 09:02:10 GMT+03:00 2026,Hayvan Bakımı,,Hindistan Cevizi Ağacı,true
+Mon Nov 30 09:38:57 GMT+03:00 2026,Mon Nov 30 12:38:57 GMT+03:00 2026,Ara iş,,Kardelen,true
+Mon Nov 30 13:53:26 GMT+03:00 2026,Mon Nov 30 16:53:26 GMT+03:00 2026,Spor,,Gül,true
+Mon Nov 30 17:40:38 GMT+03:00 2026,Mon Nov 30 19:39:31 GMT+03:00 2026,Hayvan Bakımı,,Kağıt Huşu,true
+Mon Nov 30 20:33:25 GMT+03:00 2026,Mon Nov 30 22:08:35 GMT+03:00 2026,Kariyer Hazırlığı,,Kardelen,true
+Tue Dec 01 07:42:57 GMT+03:00 2026,Tue Dec 01 09:17:41 GMT+03:00 2026,Hayvan Bakımı,,Akçaağaç,true
+Tue Dec 01 10:43:44 GMT+03:00 2026,Tue Dec 01 13:43:44 GMT+03:00 2026,Ara iş,,Altın Kanatlar,true
+Tue Dec 01 14:43:29 GMT+03:00 2026,Tue Dec 01 16:37:52 GMT+03:00 2026,Kariyer Hazırlığı,,Korkuluk,true
+Tue Dec 01 17:49:39 GMT+03:00 2026,Tue Dec 01 19:33:33 GMT+03:00 2026,Hayvan Bakımı,,Kar Tanesi Çalısı,true
+Wed Dec 02 07:57:33 GMT+03:00 2026,Wed Dec 02 09:13:31 GMT+03:00 2026,Hayvan Bakımı,,Kardelen,true
+Wed Dec 02 12:54:05 GMT+03:00 2026,Wed Dec 02 15:54:05 GMT+03:00 2026,Spor,,Kayısı Ağacı,true
+Wed Dec 02 17:54:37 GMT+03:00 2026,Wed Dec 02 19:42:47 GMT+03:00 2026,Hayvan Bakımı,,Sazlık,true
+Wed Dec 02 21:05:51 GMT+03:00 2026,Wed Dec 02 22:05:18 GMT+03:00 2026,Kariyer Hazırlığı,,Mor Salkım,true
+Thu Dec 03 07:47:47 GMT+03:00 2026,Thu Dec 03 10:47:47 GMT+03:00 2026,Hayvan Bakımı,,Osmanthus,true
+Thu Dec 03 12:30:39 GMT+03:00 2026,Thu Dec 03 13:14:07 GMT+03:00 2026,Kariyer Hazırlığı,,Osmanthus,true
+Thu Dec 03 14:44:27 GMT+03:00 2026,Thu Dec 03 17:07:56 GMT+03:00 2026,Kariyer Hazırlığı,,Maymun Ekmeği Ağacı,true
+Thu Dec 03 17:37:24 GMT+03:00 2026,Thu Dec 03 19:43:13 GMT+03:00 2026,Hayvan Bakımı,,Süsen Çiçeği,true
+Thu Dec 03 21:45:21 GMT+03:00 2026,Thu Dec 03 22:55:21 GMT+03:00 2026,Kariyer Hazırlığı,,Dans Eden Orkide Hanım,true
+Fri Dec 04 07:46:10 GMT+03:00 2026,Fri Dec 04 09:53:27 GMT+03:00 2026,Hayvan Bakımı,,Çikolata Aşkı,true
+Fri Dec 04 10:48:49 GMT+03:00 2026,Fri Dec 04 13:48:49 GMT+03:00 2026,Kariyer Hazırlığı,,Ahşap Oyuncak Diyarı,true
+Fri Dec 04 14:45:57 GMT+03:00 2026,Fri Dec 04 17:34:24 GMT+03:00 2026,Spor,,Kış Baharatları,true
+Fri Dec 04 17:34:58 GMT+03:00 2026,Fri Dec 04 19:48:15 GMT+03:00 2026,Hayvan Bakımı,,Zencefilli Kurabiye Diyarı,true
+Fri Dec 04 21:02:56 GMT+03:00 2026,Fri Dec 04 21:30:08 GMT+03:00 2026,Kariyer Hazırlığı,,Mavi Çiçek,true
+Sat Dec 05 07:47:51 GMT+03:00 2026,Sat Dec 05 09:05:56 GMT+03:00 2026,Hayvan Bakımı,,Hindistan Cevizi Ağacı,true
+Sat Dec 05 10:55:10 GMT+03:00 2026,Sat Dec 05 13:34:40 GMT+03:00 2026,Kariyer Hazırlığı,,Kış Yıldız Işığı,true
+Sat Dec 05 14:49:35 GMT+03:00 2026,Sat Dec 05 17:24:47 GMT+03:00 2026,Spor,,Köpek Ağacı,true
+Sat Dec 05 17:39:40 GMT+03:00 2026,Sat Dec 05 20:39:40 GMT+03:00 2026,Hayvan Bakımı,,Alevli Katy,true
+Sat Dec 05 21:01:51 GMT+03:00 2026,Sat Dec 05 22:37:56 GMT+03:00 2026,Kariyer Hazırlığı,,Açelya,true
+Sun Dec 06 07:47:19 GMT+03:00 2026,Sun Dec 06 10:39:49 GMT+03:00 2026,Hayvan Bakımı,,Akçaağaç,true
+Sun Dec 06 17:41:38 GMT+03:00 2026,Sun Dec 06 20:26:17 GMT+03:00 2026,Hayvan Bakımı,,Lavanta,true
+Mon Dec 07 07:54:51 GMT+03:00 2026,Mon Dec 07 10:31:41 GMT+03:00 2026,Hayvan Bakımı,,Kırağı Dileği,true
+Mon Dec 07 10:32:20 GMT+03:00 2026,Mon Dec 07 13:15:29 GMT+03:00 2026,Kariyer Hazırlığı,,Akçaağaç,true
+Mon Dec 07 13:15:48 GMT+03:00 2026,Mon Dec 07 16:15:48 GMT+03:00 2026,Spor,,Gül,true
+Mon Dec 07 18:52:57 GMT+03:00 2026,Mon Dec 07 20:56:30 GMT+03:00 2026,Hayvan Bakımı,,Gül,true
+Mon Dec 07 20:56:41 GMT+03:00 2026,Mon Dec 07 23:17:48 GMT+03:00 2026,Kariyer Hazırlığı,,Mavi Çiçek,true
+Tue Dec 08 07:52:19 GMT+03:00 2026,Tue Dec 08 10:52:19 GMT+03:00 2026,Hayvan Bakımı,,Erik Çiçeği,true
+Tue Dec 08 11:30:25 GMT+03:00 2026,Tue Dec 08 14:12:12 GMT+03:00 2026,Ara iş,,Altın Kanatlar,true
+Tue Dec 08 14:12:25 GMT+03:00 2026,Tue Dec 08 17:12:25 GMT+03:00 2026,Ara iş,,Kayısı Ağacı,true
+Tue Dec 08 17:21:21 GMT+03:00 2026,Tue Dec 08 19:57:27 GMT+03:00 2026,Hayvan Bakımı,,Mavi Meşe Ağacı,true
+Tue Dec 08 20:00:59 GMT+03:00 2026,Tue Dec 08 22:37:22 GMT+03:00 2026,Kariyer Hazırlığı,,Yaban Mersinli Makaron,true
+Wed Dec 09 07:57:30 GMT+03:00 2026,Wed Dec 09 10:23:40 GMT+03:00 2026,Hayvan Bakımı,,Yıldızlı Ağaç,true
+Wed Dec 09 15:07:52 GMT+03:00 2026,Wed Dec 09 18:01:08 GMT+03:00 2026,Spor,,Deve Tabanı,true
+Wed Dec 09 18:01:28 GMT+03:00 2026,Wed Dec 09 20:30:49 GMT+03:00 2026,Hayvan Bakımı,,Zambak Çiçeği,true
+Wed Dec 09 20:42:33 GMT+03:00 2026,Wed Dec 09 23:42:33 GMT+03:00 2026,Ara iş,,Karahindiba,true
+Thu Dec 10 07:53:32 GMT+03:00 2026,Thu Dec 10 10:53:32 GMT+03:00 2026,Hayvan Bakımı,,Mabet Ağacı,true
+Thu Dec 10 13:07:01 GMT+03:00 2026,Thu Dec 10 13:29:17 GMT+03:00 2026,Kariyer Hazırlığı,,Gül,true
+Thu Dec 10 15:50:30 GMT+03:00 2026,Thu Dec 10 18:02:23 GMT+03:00 2026,Kariyer Hazırlığı,,Ayı Pençesi Otu,true
+Thu Dec 10 18:02:39 GMT+03:00 2026,Thu Dec 10 20:40:14 GMT+03:00 2026,Hayvan Bakımı,,Venüs Sinek Kapanı,true
+Thu Dec 10 20:40:35 GMT+03:00 2026,Thu Dec 10 22:09:56 GMT+03:00 2026,Kariyer Hazırlığı,,Acı biber,true
+Fri Dec 11 07:50:26 GMT+03:00 2026,Fri Dec 11 09:54:41 GMT+03:00 2026,Hayvan Bakımı,,Kraliyet Poincianası,true
+Fri Dec 11 11:31:24 GMT+03:00 2026,Fri Dec 11 14:29:53 GMT+03:00 2026,Kariyer Hazırlığı,,Kedi kuyruğu söğüdü,true
+Fri Dec 11 14:46:48 GMT+03:00 2026,Fri Dec 11 15:35:03 GMT+03:00 2026,Kariyer Hazırlığı,,Karahindiba,true
+Fri Dec 11 18:28:23 GMT+03:00 2026,Fri Dec 11 20:47:01 GMT+03:00 2026,Hayvan Bakımı,,Kağıt Huşu,true
+
