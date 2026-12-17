@@ -59,4 +59,6 @@
 16.12.2026 | Forest SQL alıştırması (forest_alistirma1.py, DuckDB) | 70 dk
 16.12.2026 | DataLemur 205 (DISTINCT) | 20 dk
 16.12.2026 | Kaggle Pandas ders 4 anlatım (ders4_gruplama_siralama.py) | 60 dk
-sonraki adim: Kaggle Pandas ders 4 alıştırma, ders 3 çiftlik alıştırması (atlanmıştı), DataLemur 206 (ARITHMETIC)
+17.12.2026 | DataLemur 206 (ARITHMETIC) | 35 dk
+17.12.2026 | Kaggle Pandas ders 4 alıştırma | 45 dk
+sonraki adim: ders 3-4 çiftlik alıştırması (alistirma_ders3.py), DataLemur 207 (MATH FUNCTIONS), Kaggle Pandas ders 5 anlatım 

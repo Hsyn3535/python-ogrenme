@@ -61,6 +61,10 @@ a = forest.groupby(["yil", "etiket"]).apply(lambda x: x.loc[x.dakika.idxmax()])
 # agg'e liste verince her fonksiyon için ayrı bir sütun çıkar; sütunun adı fonksiyonun adı olur (len, min, max).
 # SQL: SELECT yil, COUNT(*), MIN(dakika), MAX(dakika) FROM forest GROUP BY yil
 # len satır sayısıdır (boşlar dahil). 2026'daki 180, şimdiye kadarki en uzun seans: 3 saat.
+# Dikkat: tırnaksız min/max Python'un kendi fonksiyonlarıdır; pandas 3.1.1 onları olduğu gibi kullanır. Grubun ilk değeri
+#   boşsa (NaN) sonuç NaN çıkar, pandas'ın "min"/"max"'ı ise boşları atlar. Kaggle'daki eski pandas aynı satıra FutureWarning verir.
+# Güvenli yazım: agg(["size", "min", "max"]). "size" = COUNT(*) (len gibi, boşlar dahil), "count" = COUNT(sütun) (boşları saymaz).
+# Aşağıdaki satır Forest'ta boş değer olmadığı için yine de doğru sonuç veriyor.
 forest.groupby("yil").dakika.agg([len, min, max])
 
 

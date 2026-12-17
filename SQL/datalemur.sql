@@ -100,4 +100,39 @@ LIMIT 3;
 --Assume you're given a table containing data on Amazon customers and their spending on products in different category.
 --Write a query using COUNT DISTINCT to identify the number of unique products within each product category.
 
+SELECT category, COUNT(DISTINCT product)
+FROM product_spend
+GROUP BY category;
 
+
+
+--206 SQL ARITHMETIC
+
+
+--Write a query to find the top 3 most profitable drugs sold, and how much profit they made. 
+--Assume that there are no ties in the profits. 
+--Display the result from the highest to the lowest total profit.
+
+SELECT drug, total_sales - cogs AS total_profit
+FROM pharmacy_sales
+ORDER BY total_sales - cogs DESC
+LIMIT 3;
+
+
+--Write a query that outputs the name of each credit card and the difference in the number of issued cards between the month with the highest issuance cards and the lowest issuance. 
+--Arrange the results based on the largest disparity.
+
+SELECT card_name, MAX(issued_amount) - MIN(issued_amount) AS difference
+FROM monthly_cards_issued
+GROUP BY card_name
+ORDER BY difference DESC;
+
+
+--Display the stocks which had "big-mover months", and how many of those months they had. 
+--Order your results from the stocks with the most, to least, "big-mover months".
+
+SELECT ticker, COUNT(*) AS sayim
+FROM stock_prices
+WHERE ((close - open) / open) > 0.10 OR ((open - close) / open) > 0.10 
+GROUP BY ticker
+ORDER BY sayim DESC;
